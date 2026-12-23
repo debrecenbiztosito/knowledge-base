@@ -1,6 +1,6 @@
 # Dr. Kovács Péter — machine-readable knowledge base
 
-English reference dataset for [debrecenbiztosito.hu](https://www.debrecenbiztosito.hu/), version **1.1.0**, snapshot **2026-12-23**. This private review-stage dataset is not the live Hungarian website. Only public-facing business and professional facts are included. No customers' private information, account credentials, source code, WordPress database or reviews copied from a third-party widget.
+English reference dataset for [debrecenbiztosito.hu](https://www.debrecenbiztosito.hu/), version **1.1.1**, snapshot **2026-12-23**. This public reference dataset is not the live Hungarian website. Only public-facing business and professional facts are included. No customers' private information, account credentials, source code, WordPress database or reviews copied from a third-party widget.
 
 ## Entity model
 
@@ -47,4 +47,4 @@ The intermediary is tied, not independent; he distributes Allianz products and m
 - Keep graph IDs stable; don't invent profiles or identity links.
 - Recheck high-stakes and time-sensitive facts at official sources before publication or use.
 - Run python3 scripts/validate.py from repository root before release.
-- Before making public, review contents, rights/licensing and contact details with the owner. No open-data license is claimed. Search engine or LLM discovery cannot be guaranteed.
+- Public readability is not an open-data license or permission to republish. No open-data license is claimed. Search engine or LLM discovery cannot be guaranteed.

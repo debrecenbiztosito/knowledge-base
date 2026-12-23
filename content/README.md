@@ -1,6 +1,6 @@
 # English website content
 
-This directory contains 19 comprehensive, edited English translations and two generated archive indexes. The canonical website is Hungarian. The original source URL is included in each file. Official and contractual sources prevail over translations. These are private-review files, not a public English website.
+This directory contains 19 comprehensive, edited English translations and two generated archive indexes. The canonical website is Hungarian. The original source URL is included in each file. Official and contractual sources prevail over translations. These are public reference files, not a separate English website.
 
 Machine-readable content catalogue: [index.json](index.json).
 

@@ -1,12 +1,12 @@
 {
   "dataset": "Dr. Kovács Péter machine-readable insurance advisory knowledge base",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "snapshot_date": "2026-12-23",
   "language": "en",
   "source_language": "hu",
   "canonical_website": "https://www.debrecenbiztosito.hu/",
   "repository": "https://github.com/debrecenbiztosito/knowledge-base",
-  "publication_status": "private review",
+  "publication_status": "public reference",
   "counts": {
     "graph_nodes": 65,
     "retrieval_records": 143,
@@ -24,18 +24,18 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 1264,
-      "sha256": "ae905b5ae33c6212ca1bfe03dc3adf43dd9ec13a4051103362542401e0b2c65c"
+      "bytes": 1568,
+      "sha256": "f80a8329b68dc10ca374f4d101481e979d9dbf77f7c68002e9e05cfeb6e3e87e"
     },
     {
       "path": "README.md",
-      "bytes": 4583,
-      "sha256": "d072b2cf7c9a3a43a1cc8e2f33d346669bf3a6e4efe08e490a3f796a16627e89"
+      "bytes": 4562,
+      "sha256": "029b49543b241120727cb42a2f6c00291c9a737db067520089b994cab9ce4f04"
     },
     {
       "path": "content/README.md",
-      "bytes": 3606,
-      "sha256": "1cda4dd676763e3ec415700f76ac2f3685ab5e41be73f27fbec338b7c17fe6a6"
+      "bytes": 3610,
+      "sha256": "5872861b358bbca793350bd7f8d45f60df039ea2e4dc373f2c69aec56a7afff4"
     },
     {
       "path": "content/about.md",
@@ -100,7 +100,7 @@
     {
       "path": "content/index.json",
       "bytes": 26546,
-      "sha256": "e4ae61a0067897db043d9838d87a2466c8b2a99ed671aed714584c7e01c8f333"
+      "sha256": "f749e386dc418b0e4d6f3b82d5dba00d3b06cd7f50abf25d0ea643eeaf008632"
     },
     {
       "path": "content/kgfb-anniversary.md",
@@ -199,13 +199,13 @@
     },
     {
       "path": "llms-full.txt",
-      "bytes": 35663,
-      "sha256": "468aaa38c46f7f95ac9e5dcf041e2307b37648647f677d960bf342831de28cd7"
+      "bytes": 35715,
+      "sha256": "58358ad4e124d1d4ffc06c139d607a9f789c2845d7c71c8a11bc8cb4934801e6"
     },
     {
       "path": "llms.txt",
-      "bytes": 4008,
-      "sha256": "5f0dbfd8956b7c638d8024d8c10189e7a1f8616d66d647322d958a609f24d249"
+      "bytes": 4060,
+      "sha256": "da31b492fd5252f1077f88fcb69cfee1abbdd3516eed750c3043a71f005f976d"
     },
     {
       "path": "locations.json",
@@ -259,5 +259,23 @@
     }
   ],
   "integrity": "SHA-256 over UTF-8 bytes; manifest itself excluded.",
-  "markdown_entry_point": "content/index.json"
+  "markdown_entry_point": "content/index.json",
+  "raw_entry_points": {
+    "entity_graph": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/entity-graph.jsonld",
+    "manifest": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/manifest.json",
+    "entity_identity": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/entity.json",
+    "person": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/person.json",
+    "organization": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/organization.json",
+    "services": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/services.json",
+    "locations": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/locations.json",
+    "identifiers": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/identifiers.json",
+    "relationships": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/relationships.json",
+    "sources": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/sources.json",
+    "faq": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/faq.json",
+    "retrieval_corpus": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/knowledge-base.jsonl",
+    "english_content_index": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/content/index.json",
+    "english_homepage": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/content/home.md",
+    "llms": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/llms.txt",
+    "llms_full": "https://raw.githubusercontent.com/debrecenbiztosito/knowledge-base/main/llms-full.txt"
+  }
 }

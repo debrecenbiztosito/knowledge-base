@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-23
+
+- Prepared the knowledge base for public readability by updating release and provenance metadata.
+- Added direct machine-readable raw-file entry points to the manifest. Existing translations, entity identities and source facts remain unchanged. No open-data license is granted.
+
 ## 1.1.0 — 2026-12-23
 
 - Replaced short Markdown summaries with comprehensive edited English translations of 13 substantive published pages and three articles. The blog index is assembled from published articles.

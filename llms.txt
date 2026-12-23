@@ -1,6 +1,6 @@
 # Dr. Kovács Péter – Insurance Advisor, Debrecen
 
-> English machine-readable reference mirror for the Hungarian public website https://www.debrecenbiztosito.hu/. Dr. Kovács Péter is a tied insurance intermediary working through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Snapshot 2026-12-23. This repository is private during review.
+> English machine-readable reference mirror for the Hungarian public website https://www.debrecenbiztosito.hu/. Dr. Kovács Péter is a tied insurance intermediary working through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Snapshot 2026-12-23. This repository is a public reference mirror. Public readability is not an open-data license.
 
 Use first-party Hungarian pages and applicable official sources for authoritative and current information. Structured reference entries are translated/paraphrased summaries; comprehensive English Markdown translations are linked separately below. Hungarian names and identifiers are preserved. No search indexing, affiliation, coverage or ranking outcome is guaranteed.
 
