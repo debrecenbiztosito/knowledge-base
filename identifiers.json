@@ -1,0 +1,208 @@
+{
+  "ids": [
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "scheme": "MNB insurance intermediary registration number",
+      "value": "123011100098",
+      "source_record_url": "https://regiszter.mnb.hu/Person/History?id=241519",
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "scheme": "MNB insurance intermediary registration number",
+      "value": "223090200042",
+      "source_record_url": "https://regiszter.mnb.hu/Company/History?id=262992",
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "scheme": "Hungarian company registration number",
+      "value": "09-09-035312",
+      "source_record_url": null,
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "scheme": "Google Place ID",
+      "value": "ChIJBUh6UZrwaw4RH8eU8Ru7isk",
+      "source_record_url": null,
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "scheme": "Google CID",
+      "value": "14522625677101156127",
+      "source_record_url": "https://www.google.com/maps?cid=14522625677101156127",
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "scheme": "Google KGMID",
+      "value": "/g/11w839x9fr",
+      "source_record_url": "https://www.google.hu/search?kgmid=%2Fg%2F11w839x9fr&hl=hu-HU&q=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3",
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "scheme": "Apple Maps Place ID",
+      "value": "IEE6CDADE709314F9",
+      "source_record_url": "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902",
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "scheme": "duns",
+      "value": "301212372",
+      "source_record_url": null,
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "scheme": "taxID",
+      "value": "32329021-2-09",
+      "source_record_url": null,
+      "evidence_status": "copied from approved website graph"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#bni-global",
+      "scheme": "Wikidata QID",
+      "value": "Q634723",
+      "source_record_url": "https://www.wikidata.org/entity/Q634723",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#mnb",
+      "scheme": "Wikidata QID",
+      "value": "Q774636",
+      "source_record_url": "https://www.wikidata.org/entity/Q774636",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem",
+      "scheme": "Wikidata QID",
+      "value": "Q903092",
+      "source_record_url": "https://www.wikidata.org/entity/Q903092",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#magyarorszag",
+      "scheme": "Wikidata QID",
+      "value": "Q28",
+      "source_record_url": "https://www.wikidata.org/entity/Q28",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#hajdu-bihar",
+      "scheme": "Wikidata QID",
+      "value": "Q185368",
+      "source_record_url": "https://www.wikidata.org/entity/Q185368",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#debrecen",
+      "scheme": "Wikidata QID",
+      "value": "Q79880",
+      "source_record_url": "https://www.wikidata.org/entity/Q79880",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo",
+      "scheme": "Wikidata QID",
+      "value": "Q830404",
+      "source_record_url": "https://www.wikidata.org/entity/Q830404",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-biztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q43183",
+      "source_record_url": "https://www.wikidata.org/entity/Q43183",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q2064047",
+      "source_record_url": "https://www.wikidata.org/entity/Q2064047",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q1068361",
+      "source_record_url": "https://www.wikidata.org/entity/Q1068361",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q2868302",
+      "source_record_url": "https://www.wikidata.org/entity/Q2868302",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q992350",
+      "source_record_url": "https://www.wikidata.org/entity/Q992350",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q626608",
+      "source_record_url": "https://www.wikidata.org/entity/Q626608",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q334911",
+      "source_record_url": "https://www.wikidata.org/entity/Q334911",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q2493211",
+      "source_record_url": "https://www.wikidata.org/entity/Q2493211",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas",
+      "scheme": "Wikidata QID",
+      "value": "Q1270407",
+      "source_record_url": "https://www.wikidata.org/entity/Q1270407",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles",
+      "scheme": "Wikidata QID",
+      "value": "Q189447",
+      "source_record_url": "https://www.wikidata.org/entity/Q189447",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres",
+      "scheme": "Wikidata QID",
+      "value": "Q1058438",
+      "source_record_url": "https://www.wikidata.org/entity/Q1058438",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny",
+      "scheme": "Wikidata QID",
+      "value": "Q977871",
+      "source_record_url": "https://www.wikidata.org/entity/Q977871",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    },
+    {
+      "entity_id": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites",
+      "scheme": "Wikidata QID",
+      "value": "Q2360816",
+      "source_record_url": "https://www.wikidata.org/entity/Q2360816",
+      "evidence_status": "inherited from approved website graph; not reverified here"
+    }
+  ],
+  "note": "Identifiers are strings, including Google CID. Never conflate business location and legal company; Wikidata links describe external concepts, not personal/company Wikidata identities."
+}

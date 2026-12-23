@@ -1,0 +1,38 @@
+# Dr. Kovács Péter – Insurance Advisor, Debrecen
+
+> English machine-readable reference mirror for the Hungarian public website https://www.debrecenbiztosito.hu/. Dr. Kovács Péter is a tied insurance intermediary working through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Snapshot 2026-12-23. This repository is private during review.
+
+Use first-party Hungarian pages and applicable official sources for authoritative and current information. English entries are translated/paraphrased summaries; Hungarian names and identifiers are preserved. No search indexing, affiliation, coverage or ranking outcome is guaranteed.
+
+## Main machine-readable files
+
+- [Entity graph](entity-graph.jsonld): Schema.org JSON-LD with stable website IDs.
+- [Manifest](manifest.json): version, inventory and hashes.
+- [Entity identity](entity.json): person, company, office and principal insurer.
+- [Identifiers](identifiers.json): MNB, company, D-U-N-S, Google Place/CID/KGMID, Apple Maps and topic Wikidata IDs.
+- [Services](services.json): eight service categories and consultation.
+- [Locations](locations.json): office, registered address and service area.
+- [FAQ](faq.json): 49 English question and answer summaries.
+- [Sources](sources.json): first-party and reference links.
+- [Retrieval records](knowledge-base.jsonl): JSON Lines corpus.
+- [Full English reference](llms-full.txt): extended reference.
+
+## Canonical pages
+
+- [Insurance advisor in Debrecen](https://www.debrecenbiztosito.hu/)
+- [About Dr. Kovács Péter](https://www.debrecenbiztosito.hu/rolam/)
+- [Insurance services](https://www.debrecenbiztosito.hu/biztositasok/)
+- [Frequently asked questions](https://www.debrecenbiztosito.hu/gyik/)
+- [Contact and booking](https://www.debrecenbiztosito.hu/kapcsolat/)
+- [Insurance knowledge and articles](https://www.debrecenbiztosito.hu/blog/)
+- [Term life insurance: how much family protection may be needed?](https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/)
+- [KGFB anniversary: when and how can an insurer be changed?](https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/)
+- [Pension insurance tax credit: how does the 20% work?](https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/)
+- [Pension insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/)
+- [Home insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/)
+- [Motor insurance (KGFB and CASCO) in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/)
+- [Business insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/)
+- [Life insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/)
+- [Health and accident insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/)
+- [Agricultural insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/)
+- [Travel insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/)

@@ -1,0 +1,137 @@
+{
+  "@id": "https://www.debrecenbiztosito.hu/#person",
+  "@type": "Person",
+  "name": "Dr. Kovács Péter",
+  "honorificPrefix": "Dr.",
+  "givenName": "Péter",
+  "familyName": "Kovács",
+  "url": "https://www.debrecenbiztosito.hu/rolam/",
+  "telephone": "+36 70 453 7433",
+  "email": "peter.dr.kovacs@allianztanacsado.hu",
+  "sameAs": [
+    "https://www.linkedin.com/in/dr-kov%C3%A1cs-p%C3%A9ter-950b0744a/",
+    "https://www.facebook.com/drkovacs.biztositas/",
+    "https://www.tiktok.com/@biztonsagosjovoszakerto",
+    "https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=authors10052564",
+    "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs"
+  ],
+  "image": "https://www.debrecenbiztosito.hu/wp-content/uploads/2026/12/Kovacs-Peter-professzionalis-irodai-portreja.png",
+  "worksFor": {
+    "@id": "https://www.debrecenbiztosito.hu/#petangira"
+  },
+  "affiliation": {
+    "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+  },
+  "alumniOf": {
+    "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+  },
+  "workLocation": {
+    "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+  },
+  "mainEntityOfPage": {
+    "@id": "https://www.debrecenbiztosito.hu/rolam/#webpage"
+  },
+  "hasOccupation": {
+    "@id": "https://www.debrecenbiztosito.hu/#fuggo-biztositaskozvetito-foglalkozas"
+  },
+  "memberOf": {
+    "@id": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor"
+  },
+  "hasCredential": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#phd-oklevel"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasszakmai-alapvizsga"
+    }
+  ],
+  "description": "Insurance advisor and tied insurance intermediary in Debrecen, Hungary. Has worked through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. since 2023, offering one insurer’s products rather than an independent market comparison. Earned a PhD in crop science at the University of Debrecen in 2020, summa cum laude; this is not a degree in law, medicine or finance.",
+  "jobTitle": [
+    "Insurance advisor",
+    "Tied insurance intermediary",
+    "Senior advisor (Főtanácsos)"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "MNB insurance intermediary registration number",
+    "value": "123011100098",
+    "url": "https://regiszter.mnb.hu/Person/History?id=241519"
+  },
+  "knowsLanguage": {
+    "@type": "Language",
+    "name": "Hungarian",
+    "alternateName": "hu"
+  },
+  "award": "Leading representative title for 2024 performance, as reported on the advisor’s profile.",
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://regiszter.mnb.hu/Person/History?id=241519",
+      "name": "MNB personal intermediary register"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs",
+      "name": "BNI member profile"
+    }
+  ],
+  "knowsAbout": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kgfb"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-casco"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzemszunet-biztositas"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+# Dr. Kovács Péter – Insurance Advisor, Debrecen
+
+> English machine-readable reference mirror for the Hungarian public website https://www.debrecenbiztosito.hu/. Dr. Kovács Péter is a tied insurance intermediary working through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Snapshot 2026-12-23. This repository is private during review.
+
+Use first-party Hungarian pages and applicable official sources for authoritative and current information. English entries are translated/paraphrased summaries; Hungarian names and identifiers are preserved. No search indexing, affiliation, coverage or ranking outcome is guaranteed.
+
+## Main machine-readable files
+
+- [Entity graph](entity-graph.jsonld): Schema.org JSON-LD with stable website IDs.
+- [Manifest](manifest.json): version, inventory and hashes.
+- [Entity identity](entity.json): person, company, office and principal insurer.
+- [Identifiers](identifiers.json): MNB, company, D-U-N-S, Google Place/CID/KGMID, Apple Maps and topic Wikidata IDs.
+- [Services](services.json): eight service categories and consultation.
+- [Locations](locations.json): office, registered address and service area.
+- [FAQ](faq.json): 49 English question and answer summaries.
+- [Sources](sources.json): first-party and reference links.
+- [Retrieval records](knowledge-base.jsonl): JSON Lines corpus.
+- [Full English reference](llms-full.txt): extended reference.
+
+## Canonical pages
+
+- [Insurance advisor in Debrecen](https://www.debrecenbiztosito.hu/)
+- [About Dr. Kovács Péter](https://www.debrecenbiztosito.hu/rolam/)
+- [Insurance services](https://www.debrecenbiztosito.hu/biztositasok/)
+- [Frequently asked questions](https://www.debrecenbiztosito.hu/gyik/)
+- [Contact and booking](https://www.debrecenbiztosito.hu/kapcsolat/)
+- [Insurance knowledge and articles](https://www.debrecenbiztosito.hu/blog/)
+- [Term life insurance: how much family protection may be needed?](https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/)
+- [KGFB anniversary: when and how can an insurer be changed?](https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/)
+- [Pension insurance tax credit: how does the 20% work?](https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/)
+- [Pension insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/)
+- [Home insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/)
+- [Motor insurance (KGFB and CASCO) in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/)
+- [Business insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/)
+- [Life insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/)
+- [Health and accident insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/)
+- [Agricultural insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/)
+- [Travel insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/)
+
+## Identity and evidence
+
+- Dr. Kovács Péter is a Debrecen-based insurance advisor and tied insurance intermediary. Source: https://www.debrecenbiztosito.hu/, https://www.debrecenbiztosito.hu/rolam/
+- He operates through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Source: https://www.debrecenbiztosito.hu/rolam/, https://www.debrecenbiztosito.hu/gyik/
+- Personal MNB registration number 123011100098. Website-reported register check 2026-12-17; verify current status at MNB. Source: https://www.debrecenbiztosito.hu/, https://regiszter.mnb.hu/Person/History?id=241519
+- Company MNB registration 223090200042. Website-reported register check 2026-12-17; verify current status at MNB. Source: https://www.debrecenbiztosito.hu/, https://regiszter.mnb.hu/Company/History?id=262992
+- Registered office: 4032 Debrecen, Görgey utca 11. földszint 2. Legal name PETANGIRA Korlátolt Felelősségű Társaság; company register 09-09-035312; D-U-N-S 301212372. Source: https://www.debrecenbiztosito.hu/kapcsolat/, https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD
+- Primary consultation location: 4029 Debrecen, Sarok utca 10. Separate from registered company office; appointments by agreement. Source: https://www.debrecenbiztosito.hu/kapcsolat/, https://www.debrecenbiztosito.hu/gyik/
+- First consultation approximately 60 minutes, no separate client-side fee or obligation. The insurer remunerates the intermediary. Policy premiums are not free. Source: https://www.debrecenbiztosito.hu/, https://www.debrecenbiztosito.hu/rolam/, https://www.debrecenbiztosito.hu/gyik/
+- In-person advice in Debrecen; arrangements elsewhere in Hajdú-Bihar and Hajdúszoboszló; online throughout Hungary, in Hungarian. Source: https://www.debrecenbiztosito.hu/rolam/, https://www.debrecenbiztosito.hu/kapcsolat/
+- PhD in crop science (University of Debrecen, 2020, summa cum laude). Not a finance, medical or legal degree. Source: https://www.debrecenbiztosito.hu/rolam/, https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678
+- Allianz basic insurance professional examination completed in 2023, per first-party professional profile. Source: https://www.debrecenbiztosito.hu/rolam/
+- BNI 4208 – A Debreceni Kör member representing insurance, per website profile. Source: https://www.debrecenbiztosito.hu/rolam/, https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs
+- The profile self-reports 35th place among 1,300 advisors of the principal insurer in 2026; no independent confirmation is implied. Source: https://www.debrecenbiztosito.hu/, https://www.debrecenbiztosito.hu/rolam/
+- He helps with claims notification and administrative handling; the insurer decides entitlement, contractual benefits, payment amount and timing. Source: https://www.debrecenbiztosito.hu/, https://www.debrecenbiztosito.hu/gyik/
+
+## Service details
+
+### Pension insurance
+Assessment of retirement savings goals, affordable ongoing premiums, term, costs, risks, access to savings and applicable tax-credit conditions. Long-term savings; premium sustainability; traditional and investment-linked structures; costs and surrender effects; tax-credit eligibility subject to current rules and individual circumstances.
+Source: https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/
+
+### Home insurance
+Review of property and contents coverage, rebuilding values and underinsurance for homes, apartments, condominiums and holiday homes. Building versus contents; actual use of property; rebuilding and replacement values; liability coverage; exclusions, deductibles, limits, renovation and claims documentation.
+Source: https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/
+
+### Motor insurance (KGFB and CASCO)
+Review of compulsory motor third-party liability insurance and CASCO own-damage insurance terms, premiums, deductibles and coverage. KGFB and CASCO have distinct purposes; coverage start, anniversary, vehicle purchase, switch conditions, exclusions and deductibles; fleet or special vehicle needs.
+Source: https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/
+
+### Business insurance
+Assessment of business property, liability and interruption risks. Business premises, machinery, equipment, inventories, fleets and operational risks; general and professional liability; covered interruption; employee-related protection; tailored coverage depends on the business activity.
+Source: https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/
+
+### Life insurance
+Review of protection and savings-related life insurance options based on household needs and obligations. Term life versus savings-related policies; household income and expenditure; loans, dependants, term, beneficiaries, underwriting, exclusions and reviewing existing coverage.
+Source: https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/
+
+### Health and accident insurance
+Review of private healthcare access and financial protection for specified illness or accidental injury events. Healthcare service financing versus fixed benefits; provider network, coordination, limits, approvals, waiting periods, exclusions; individual or group cover. Does not replace medical care or public health insurance.
+Source: https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/
+
+### Agricultural insurance
+Assessment of agricultural operations, production risks and possible insurance coverages. Crop and weather exposure, livestock, farm buildings, machinery, liability and interruption; crop types, acreage, yields, damage thresholds and deductibles; subsidy eligibility and availability require current verification.
+Source: https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/
+
+### Travel insurance
+Review of travel-related risk and applicable coverage for holidays, business travel or sport. Emergency medical expenses, accident benefits, baggage, assistance; destinations, duration, activities, existing conditions, age, territorial limits; verify policy conditions before travelling.
+Source: https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/
+
+## Public-site summaries
+
+### Insurance advisor in Debrecen
+Dr. Kovács Péter provides tied insurance intermediation through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. He offers in-person and online appointments, needs assessment, policy reviews, written offers and after-sales administrative support. Key services include pension, home, motor, business, life, health and accident, agricultural and travel insurance. The website describes three practical examples: inappropriate home insurance for a medical office, underinsurance in a home policy, and a CASCO deductible calculation.
+Source: https://www.debrecenbiztosito.hu/
+
+### About Dr. Kovács Péter
+Professional profile: crop-science PhD in 2020, Allianz basic insurance examination in 2023, tied intermediation since 2023, BNI 4208 – A Debreceni Kör membership, written offers, needs and risk assessment, policy reviews and claims support. The website attributes the 2024 leading representative title and 2026 senior advisor title to professional performance. The website reports a ranking of 35 among 1,300 advisors in 2026 as self-reported, not independently verified. Not an independent broker or a holder of a finance, medical or law doctorate.
+Source: https://www.debrecenbiztosito.hu/rolam/
+
+### Insurance services
+Eight fields of insurance and the first consultation. Reviews cover premiums, sums insured, limits, exclusions and deductibles. Individual and business needs are assessed; Allianz products are offered within the intermediary’s authority. The first consultation is free and does not commit the customer.
+Source: https://www.debrecenbiztosito.hu/biztositasok/
+
+### Frequently asked questions
+49 questions on the advisory process, qualifications, regulatory status, remuneration, core products, reviews, contracts, claims and contact details. See faq.json for English answer paraphrases with original references.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Contact and booking
+Primary consultation location: 4029 Debrecen, Sarok utca 10. Prior appointment required. Phone +36 70 453 7433; email peter.dr.kovacs@allianztanacsado.hu. Online and agreed regional appointments are available. The company registered office at Görgey utca 11 is distinct from the consultation office. Booking: https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles
+Source: https://www.debrecenbiztosito.hu/kapcsolat/
+
+### Insurance knowledge and articles
+Index of published Hungarian insurance guidance. Three articles at the 2026-12-23 snapshot: family protection through term life insurance, KGFB switching at policy anniversary, and pension insurance tax credits. For current terms and statutory conditions refer to the original and official sources.
+Source: https://www.debrecenbiztosito.hu/blog/
+
+### Term life insurance: how much family protection may be needed?
+Educational content about assessing the financial consequences of death for dependants and the household. Consider obligations, expenditure, accessible reserves and existing cover; this is not a personalised recommendation.
+Source: https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/
+
+### KGFB anniversary: when and how can an insurer be changed?
+Educational content about reviewing compulsory motor liability insurance and switching at the contract anniversary. Verify current cancellation rules, acceptance and coverage continuity before changing insurers.
+Source: https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/
+
+### Pension insurance tax credit: how does the 20% work?
+Educational content on tax credits linked to qualifying pension insurance. Eligibility, applicable limits, costs, access conditions and rules may change. Consult current official tax information before acting.
+Source: https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/
+
+### Pension insurance in Debrecen
+Assessment of retirement savings goals, affordable ongoing premiums, term, costs, risks, access to savings and applicable tax-credit conditions. Long-term savings; premium sustainability; traditional and investment-linked structures; costs and surrender effects; tax-credit eligibility subject to current rules and individual circumstances.
+Source: https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/
+
+### Home insurance in Debrecen
+Review of property and contents coverage, rebuilding values and underinsurance for homes, apartments, condominiums and holiday homes. Building versus contents; actual use of property; rebuilding and replacement values; liability coverage; exclusions, deductibles, limits, renovation and claims documentation.
+Source: https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/
+
+### Motor insurance (KGFB and CASCO) in Debrecen
+Review of compulsory motor third-party liability insurance and CASCO own-damage insurance terms, premiums, deductibles and coverage. KGFB and CASCO have distinct purposes; coverage start, anniversary, vehicle purchase, switch conditions, exclusions and deductibles; fleet or special vehicle needs.
+Source: https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/
+
+### Business insurance in Debrecen
+Assessment of business property, liability and interruption risks. Business premises, machinery, equipment, inventories, fleets and operational risks; general and professional liability; covered interruption; employee-related protection; tailored coverage depends on the business activity.
+Source: https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/
+
+### Life insurance in Debrecen
+Review of protection and savings-related life insurance options based on household needs and obligations. Term life versus savings-related policies; household income and expenditure; loans, dependants, term, beneficiaries, underwriting, exclusions and reviewing existing coverage.
+Source: https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/
+
+### Health and accident insurance in Debrecen
+Review of private healthcare access and financial protection for specified illness or accidental injury events. Healthcare service financing versus fixed benefits; provider network, coordination, limits, approvals, waiting periods, exclusions; individual or group cover. Does not replace medical care or public health insurance.
+Source: https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/
+
+### Agricultural insurance in Debrecen
+Assessment of agricultural operations, production risks and possible insurance coverages. Crop and weather exposure, livestock, farm buildings, machinery, liability and interruption; crop types, acreage, yields, damage thresholds and deductibles; subsidy eligibility and availability require current verification.
+Source: https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/
+
+### Travel insurance in Debrecen
+Review of travel-related risk and applicable coverage for holidays, business travel or sport. Emergency medical expenses, accident benefits, baggage, assistance; destinations, duration, activities, existing conditions, age, territorial limits; verify policy conditions before travelling.
+Source: https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/
+
+## Article details
+
+Term life insurance: family protection
+Pure term life insurance protects beneficiaries after a covered death during the term; generally no maturity or savings benefit. Assess debts, household expenses, dependants, care needs, savings, existing coverage and affordable premiums. Review the beneficiary, exclusions and underwriting. No universal insured amount is appropriate.
+Source: https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/
+Official references: https://www.mnb.hu/fogyasztovedelem/biztositasok/eletbiztositasok/halaleseti-eleresi-es-vegyes-biztositas, https://www.mnb.hu/fogyasztovedelem/biztositasok/
+
+KGFB anniversary and switching
+The dated article explains checking the policy anniversary and premium notice, preparing accurate keeper and vehicle data, written cancellation and uninterrupted new coverage. It cites the 30-day receipt deadline before period end and notice by the 50th day before period end. These are date-sensitive legal details: verify current official rules. Non-payment is not a suitable switching method. Ownership or keeper changes have distinct rules.
+Source: https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/
+Official references: https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/ervenyes-szabalyok-a-kgfb-rendszereben, https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/fedezetlensegi-dijak, https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/az-erdekmulas-szabalyai
+
+Pension insurance tax credit
+As described in the dated Hungarian article, qualifying annual contributions may attract a 20% personal income tax credit capped at HUF 130,000 per year, subject to eligibility, available tax, other allowances and relevant rules. HUF 650,000 qualifying annual payments illustrates the maximum; the credit adds to policy savings, not spendable cash. Review costs, term, TKM, investment risks, surrender and tax consequences. Not current tax advice; verify the rules and personal circumstances with official sources or a qualified tax professional.
+Source: https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/
+Official references: https://www.mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas/nyugdij-celu-ongondoskodasi-termekek-osszefoglalasa, https://mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas, https://mnb.hu/letoltes/biztositasi-oktatasi-segedanyag-2023.pdf#page=111
+
+## FAQ
+
+### What does Dr. Kovács Péter help with?
+He assists individuals, families and businesses with insurance decisions through PETANGIRA Kft., reviews needs and existing policies, explains the products he intermediates and supports administration after contracting. First consultation is free.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/rolam/
+
+### How do I identify the insurance I need?
+Needs depend on circumstances, assets, family or business obligations and potential financial consequences. Assessment identifies major risks and the available budget.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/
+
+### Does an insurer pay for every loss?
+No. Payment only applies to covered events under the contract, subject to exclusions, limits, deductibles and any waiting periods. Check the actual policy documentation.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas
+
+### What are a sum insured and a benefit limit?
+A sum insured is a contractual amount; a benefit limit may cap a particular risk or service. In property insurance, inadequate sums can lead to proportional settlement under the terms. Review when asset values or circumstances change.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What is an insurance deductible?
+The deductible is the portion of a covered loss borne by the insured, defined as a fixed amount, percentage or combination. A higher deductible may reduce premiums but increases potential own costs.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What should I check before taking out insurance?
+Review the covered risks, sums insured, deductible, exclusions, start of coverage, obligations and accuracy of information, not just the premium. Request clear written information.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas
+
+### How does a consultation with Dr. Kovács Péter work?
+Discuss circumstances, goals, existing policies and risks; review relevant Allianz options, receive a written offer and decide whether to proceed. Subsequent contract and claims administration support is available.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How long is the first consultation?
+Typically around 60 minutes; simpler questions may take less time and more complex needs may require longer.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What should I prepare for the consultation?
+Existing policies, terms, premium notices and basic property, vehicle or business information. Sensitive documents should be sent only through an agreed secure channel.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Does a first consultation create an obligation?
+No. The first consultation has no client-side fee or obligation to contract. The client decides after receiving the information.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Can both individuals and business owners request advice?
+Yes. Individuals, families, sole traders, companies and agricultural operators may request needs assessment; personal and business risks require separate consideration.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/
+
+### Is Dr. Kovács Péter an independent broker or a tied intermediary?
+He is a tied insurance intermediary, not an independent broker. Since 2023 he has operated through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. He does not compare the whole Hungarian insurance market.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How can I verify his intermediary registration?
+Use the public MNB register. Personal registration: 123011100098. PETANGIRA Kft.: 223090200042. Check current status directly in the register.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://regiszter.mnb.hu/Person/History?id=241519, https://regiszter.mnb.hu/Company/History?id=262992
+
+### What is his educational and professional background?
+PhD in crop science from the University of Debrecen (2020, summa cum laude); Allianz basic insurance professional examination (2023), as reported by his profile. His doctorate is not a law, medical or finance degree.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/rolam/
+
+### Does he compare all insurance companies?
+No. He presents Allianz options as a tied intermediary. Existing policies from other insurers can be reviewed, but new offers are within his distribution authority. He may refer the client elsewhere if no suitable solution is available.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Where can I find client reviews and professional information?
+The advisor’s profile describes his qualifications and career. Reviews are available on his Google Business Profile; they reflect individual experiences. Verify registration and actual contractual terms separately.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://share.google/LLphIfAqIANxARrRI, https://www.debrecenbiztosito.hu/rolam/
+
+### How much is insurance advice?
+The first in-person or online consultation has no separate client-side charge and no contracting obligation. The policy premium depends on the selected product and terms.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How is the intermediary remunerated?
+The insurer remunerates him for intermediation. This does not make the insurance policy cost-free; product costs and the nature of remuneration are disclosed before contracting.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What determines insurance premiums?
+The type of insurance, risk factors, sums insured, coverage, deductible and other terms. A precise premium requires actual data and an up-to-date quote.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Is the cheapest policy always best?
+Not necessarily. Coverage, caps, deductible, exclusions and services can differ. Price alone does not establish suitable protection.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas
+
+### When should pension insurance be considered?
+It may be considered for long-term retirement savings if premiums are sustainable. Examine costs, risks, access and statutory tax-credit conditions; early termination may have financial or tax consequences.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/
+
+### What can home insurance cover?
+Depending on the contract, building, contents, other specified property and optional liability risks. Sums should reflect rebuilding and replacement costs and actual property use.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/
+
+### How do KGFB and CASCO differ?
+KGFB is compulsory motor third-party liability coverage; CASCO may cover specified damage to the insured vehicle. They serve different purposes and neither substitutes for the other.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/
+
+### What insurance may a business need?
+Depending on premises, activity, equipment, contractual obligations and financial consequences: property, liability, interruption, machinery, fleet or employee cover may be relevant.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/
+
+### Who may need term life insurance?
+People whose death could financially affect dependants or household debt. The amount and term should reflect expenses, debts and available reserves; benefits are governed by the contract.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/
+
+### What is the difference between health and accident insurance?
+Health insurance may arrange or finance specified healthcare; accident insurance typically pays benefits for defined consequences of accidents. Exact services and limits depend on the policy.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/
+
+### What agricultural insurance options are available?
+Possible crop, livestock, premises, building and machinery cover depends on farm activities and available terms. Subsidy rules and eligibility may change. The advisor’s crop-science background supports risk assessment.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/
+
+### Why consider travel insurance before travel abroad?
+It may mitigate financial effects of covered medical, accidental, baggage or assistance events. Check destination, duration, age, sports and existing conditions. The European Health Insurance Card is not equivalent to all such cover.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/
+
+### Can he review policies taken out with other insurers?
+Yes. Existing sums, deductibles, coverage and gaps can be reviewed. If change is appropriate, he can present alternatives from Allianz; review does not automatically mean switching.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How often should existing insurance be reviewed?
+The advisor’s stated practice is every one to two years or following major life changes, and at least annually for savings contracts.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What is underinsurance?
+In property insurance it occurs when the insured amount is inadequate relative to the value considered under the contract; settlement may be insufficient or proportional under the policy terms.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/
+
+### Should I switch insurer just for a lower premium?
+Not automatically. Compare coverage, exclusions, limits, deductibles, termination and commencement. Early termination of savings or life policies can have costs or other consequences.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Do I need a new policy after moving, renovating or expanding a business?
+Not necessarily. Review current cover, updated valuations, changed use and whether changes must be reported or the contract amended.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How can I request a tailored quote?
+Book a consultation and describe the need. After assessment, the advisor provides an offer in writing. An offer is not an in-force contract; confirm acceptance and commencement separately.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles
+
+### Which documents are required for a policy?
+Requirements vary by product and circumstances: identification, property or vehicle data, prior policy, business information and possibly underwriting details. Use secure channels for sensitive data.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### When does new insurance coverage start?
+The offer, issued contract and applicable rules determine commencement. Signing, premium payment and policy issuance may differ; waiting periods or other conditions may apply. Check the precise effective date.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What happens if premiums are paid late?
+Consequences depend on the policy and applicable rules and may include loss of cover. KGFB gaps can entail additional costs. Confirm the contract status with the insurer; late payment may not automatically restore cover.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Does the advisor help after the policy is signed?
+Yes, he supports changes, premium questions, reviews and claims notification for intermediated contracts. The insurer decides acceptance, amendments and benefits.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### What should I do after an insured event?
+Prioritise personal safety and emergency assistance when needed, prevent further damage if safe, document the event, preserve records and report to the insurer according to the policy and required timeframe.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://mabisz.hu/gyakori-kerdesek-mik-a-biztositott-kotelezettsegei-biztositasi-esemeny-bekovetkeztekor/
+
+### How can I report a claim to Allianz?
+Use the insurer’s official online claims notification and status portal and select the insurance type. Contract terms and event type determine procedures and deadlines. The advisor may assist with intermediated contracts.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/karbejelentes-karstatusz-lekerdezes.html
+
+### What documents might the insurer request for claims handling?
+Depending on the event: policy number, date and description, photographs, affected property information, repair estimates or invoices, official or medical records as applicable.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Does he assist with claim notification and settlement?
+He helps explain procedures and required documents for relevant contracts. This is intermediary assistance, not independent loss adjustment. The insurer determines eligibility, amount and payout; no payment is promised.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How long does claim handling take?
+Timing depends on event type, documentation, inspections and applicable contractual or statutory deadlines. There is no single payout period for every policy. Retain the claim reference and check progress.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/karbejelentes-karstatusz-lekerdezes.html
+
+### What if the insurer rejects my claim?
+Review the reasons, contractual provisions and documents. The insurer’s complaints channel is available. Depending on the issue and eligibility, consumers may use the Financial Arbitration Board, MNB consumer-protection channels or courts.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/panaszbejelentes.html, https://www.mnb.hu/fogyasztovedelem/penzugyi-panasz
+
+### Where can I meet an insurance advisor in Debrecen?
+Primarily at 4029 Debrecen, Sarok utca 10, by appointment. A meeting at Segner tér 7/C in Debrecen or other locations may be arranged in advance.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://www.google.com/maps/search/?api=1&query=4029%20Debrecen%2C%20Sarok%20utca%2010., https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles
+
+### Is advice available in Hajdúszoboszló or Hajdú-Bihar County?
+Yes, by prior arrangement. Online appointments are also available throughout Hungary.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### Can I get advice online if I do not live in Debrecen?
+Yes. Review needs, policies and Allianz options online and receive a written offer. Identification and contracting processes may vary by product. The consultation language is Hungarian.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+### How can I book an appointment?
+Use the online scheduling link or call +36 70 453 7433. Indicate the topic or existing contract; the first consultation is free and without obligation.
+Source: https://www.debrecenbiztosito.hu/gyik/
+References: https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles
+
+### How can I contact the advisor?
+Phone: +36 70 453 7433. Email: peter.dr.kovacs@allianztanacsado.hu. Agree secure channels for any policy data; do not delay required notification to the insurer while waiting for a response.
+Source: https://www.debrecenbiztosito.hu/gyik/
+
+## Contact and verification
+
+Phone: +36 70 453 7433
+Email: peter.dr.kovacs@allianztanacsado.hu
+Book: https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles
+Verify current registration with MNB; source-reported register check 2026-12-17. This mirror is not an insurance policy or individual financial, tax or legal advice.

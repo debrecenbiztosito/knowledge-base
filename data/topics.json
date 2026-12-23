@@ -1,0 +1,131 @@
+{
+  "topics": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q43183",
+      "name": "Insurance",
+      "alternateName": "Biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2064047",
+      "name": "Home insurance",
+      "alternateName": "Lakásbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1068361",
+      "name": "Motor insurance",
+      "alternateName": "Gépjármű-biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2868302",
+      "name": "Property insurance",
+      "alternateName": "Vagyonbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q992350",
+      "name": "Liability insurance",
+      "alternateName": "Felelősségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q626608",
+      "name": "Life insurance",
+      "alternateName": "Életbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q334911",
+      "name": "Health insurance",
+      "alternateName": "Egészségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2493211",
+      "name": "Accident insurance",
+      "alternateName": "Balesetbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1270407",
+      "name": "Travel insurance",
+      "alternateName": "Utasbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas",
+      "@type": "DefinedTerm",
+      "name": "Pension insurance",
+      "alternateName": "Nyugdíjbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Business insurance",
+      "alternateName": "Vállalkozói biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Agricultural insurance",
+      "alternateName": "Mezőgazdasági biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kgfb",
+      "@type": "DefinedTerm",
+      "name": "Compulsory motor third-party liability insurance (KGFB)",
+      "alternateName": "Kötelező gépjármű-felelősségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-casco",
+      "@type": "DefinedTerm",
+      "name": "CASCO motor own-damage insurance",
+      "alternateName": "CASCO biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzemszunet-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Business interruption insurance",
+      "alternateName": "Üzemszünet-biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q189447",
+      "name": "Risk management",
+      "alternateName": "Kockázatkezelés"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1058438",
+      "name": "Risk assessment",
+      "alternateName": "Kockázatfelmérés"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q977871",
+      "name": "Insurance policy",
+      "alternateName": "Biztosítási kötvény"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2360816",
+      "name": "Business networking",
+      "alternateName": "Üzleti kapcsolatépítés"
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "service_provider": "https://www.debrecenbiztosito.hu/#petangira",
+  "principal_insurer": "https://www.debrecenbiztosito.hu/#allianz-hungaria",
+  "consultation": {
+    "@id": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+    "@type": "Service",
+    "url": "https://www.debrecenbiztosito.hu/rolam/",
+    "provider": {
+      "@id": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    "areaServed": [
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+      }
+    ],
+    "name": "Initial insurance consultation",
+    "serviceType": "Insurance needs assessment",
+    "description": "Typically around 60 minutes. Existing policies, circumstances, needs, goals and risks are reviewed. No separate client fee and no commitment to take out a policy. Insurance premiums and costs are contract-specific.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "HUF",
+      "description": "Initial consultation only; not an insurance premium."
+    }
+  },
+  "core_service": {
+    "@id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+    "@type": "Service",
+    "url": "https://www.debrecenbiztosito.hu/biztositasok/",
+    "provider": {
+      "@id": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    "areaServed": [
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+      }
+    ],
+    "category": {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+    },
+    "name": "Insurance advice and tied insurance intermediation",
+    "serviceType": "Insurance advice and intermediation",
+    "description": "Needs assessment, review of existing contracts, explanation of solutions from Allianz Hungária Zrt., written offers and administrative support. In-person appointments in Debrecen and by arrangement in the region; online throughout Hungary.",
+    "hasOfferCatalog": {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    },
+    "availableChannel": [
+      {
+        "@type": "ServiceChannel",
+        "serviceLocation": {
+          "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+        },
+        "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+      },
+      {
+        "@type": "ServiceChannel",
+        "name": "Online consultation",
+        "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+      }
+    ]
+  },
+  "service_catalog": {
+    "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus",
+    "@type": "OfferCatalog",
+    "name": "Insurance advisory services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+        }
+      }
+    ]
+  },
+  "services": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "@type": "Service",
+      "name": "Pension insurance advice and intermediation",
+      "serviceType": "Pension insurance",
+      "description": "Assessment of retirement savings goals, affordable ongoing premiums, term, costs, risks, access to savings and applicable tax-credit conditions.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Long-term savings; premium sustainability; traditional and investment-linked structures; costs and surrender effects; tax-credit eligibility subject to current rules and individual circumstances."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "@type": "Service",
+      "name": "Home insurance advice and intermediation",
+      "serviceType": "Home insurance",
+      "description": "Review of property and contents coverage, rebuilding values and underinsurance for homes, apartments, condominiums and holiday homes.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Building versus contents; actual use of property; rebuilding and replacement values; liability coverage; exclusions, deductibles, limits, renovation and claims documentation."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "@type": "Service",
+      "name": "Motor insurance (KGFB and CASCO) advice and intermediation",
+      "serviceType": "Motor insurance (KGFB and CASCO)",
+      "description": "Review of compulsory motor third-party liability insurance and CASCO own-damage insurance terms, premiums, deductibles and coverage.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "KGFB and CASCO have distinct purposes; coverage start, anniversary, vehicle purchase, switch conditions, exclusions and deductibles; fleet or special vehicle needs."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "@type": "Service",
+      "name": "Business insurance advice and intermediation",
+      "serviceType": "Business insurance",
+      "description": "Assessment of business property, liability and interruption risks.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Business premises, machinery, equipment, inventories, fleets and operational risks; general and professional liability; covered interruption; employee-related protection; tailored coverage depends on the business activity."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "@type": "Service",
+      "name": "Life insurance advice and intermediation",
+      "serviceType": "Life insurance",
+      "description": "Review of protection and savings-related life insurance options based on household needs and obligations.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Term life versus savings-related policies; household income and expenditure; loans, dependants, term, beneficiaries, underwriting, exclusions and reviewing existing coverage."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "@type": "Service",
+      "name": "Health and accident insurance advice and intermediation",
+      "serviceType": "Health and accident insurance",
+      "description": "Review of private healthcare access and financial protection for specified illness or accidental injury events.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Healthcare service financing versus fixed benefits; provider network, coordination, limits, approvals, waiting periods, exclusions; individual or group cover. Does not replace medical care or public health insurance."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "@type": "Service",
+      "name": "Agricultural insurance advice and intermediation",
+      "serviceType": "Agricultural insurance",
+      "description": "Assessment of agricultural operations, production risks and possible insurance coverages.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Crop and weather exposure, livestock, farm buildings, machinery, liability and interruption; crop types, acreage, yields, damage thresholds and deductibles; subsidy eligibility and availability require current verification."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "@type": "Service",
+      "name": "Travel insurance advice and intermediation",
+      "serviceType": "Travel insurance",
+      "description": "Review of travel-related risk and applicable coverage for holidays, business travel or sport.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ],
+      "topic_summary": "Emergency medical expenses, accident benefits, baggage, assistance; destinations, duration, activities, existing conditions, age, territorial limits; verify policy conditions before travelling."
+    }
+  ],
+  "coverage_warning": "Descriptions are general, not a quotation, exhaustive coverage list or contract."
+}

@@ -1,0 +1,810 @@
+{
+  "relationships": [
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/worksFor",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/affiliation",
+      "object": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/alumniOf",
+      "object": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/workLocation",
+      "object": "https://www.debrecenbiztosito.hu/#insurance-agency"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/mainEntityOfPage",
+      "object": "https://www.debrecenbiztosito.hu/rolam/#webpage"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/hasOccupation",
+      "object": "https://www.debrecenbiztosito.hu/#fuggo-biztositaskozvetito-foglalkozas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/memberOf",
+      "object": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/hasCredential",
+      "object": "https://www.debrecenbiztosito.hu/#phd-oklevel"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/hasCredential",
+      "object": "https://www.debrecenbiztosito.hu/#biztositasszakmai-alapvizsga"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-kgfb"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-casco"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-uzemszunet-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#person",
+      "predicate": "https://schema.org/knowsAbout",
+      "object": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#petangira",
+      "predicate": "https://schema.org/location",
+      "object": "https://www.debrecenbiztosito.hu/#insurance-agency"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#petangira",
+      "predicate": "https://schema.org/contactPoint",
+      "object": "https://www.debrecenbiztosito.hu/#contactpoint"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#petangira",
+      "predicate": "https://schema.org/hasOfferCatalog",
+      "object": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/containedInPlace",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/parentOrganization",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/contactPoint",
+      "object": "https://www.debrecenbiztosito.hu/#contactpoint"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "predicate": "https://schema.org/hasOfferCatalog",
+      "object": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "predicate": "https://schema.org/hasOfferCatalog",
+      "object": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#website",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#website",
+      "predicate": "https://schema.org/about",
+      "object": "https://www.debrecenbiztosito.hu/#person"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#website",
+      "predicate": "https://schema.org/about",
+      "object": "https://www.debrecenbiztosito.hu/#insurance-agency"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#phd-oklevel",
+      "predicate": "https://schema.org/recognizedBy",
+      "object": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#biztositasszakmai-alapvizsga",
+      "predicate": "https://schema.org/recognizedBy",
+      "object": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor",
+      "predicate": "https://schema.org/parentOrganization",
+      "object": "https://www.debrecenbiztosito.hu/#bni-global"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor",
+      "predicate": "https://schema.org/member",
+      "object": "https://www.debrecenbiztosito.hu/#person"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor",
+      "predicate": "https://schema.org/location",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678",
+      "predicate": "https://schema.org/author",
+      "object": "https://www.debrecenbiztosito.hu/#person"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#hajdu-bihar",
+      "predicate": "https://schema.org/containedInPlace",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#debrecen",
+      "predicate": "https://schema.org/containedInPlace",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#hajduszoboszlo",
+      "predicate": "https://schema.org/containedInPlace",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/provider",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/areaServed",
+      "object": "https://www.debrecenbiztosito.hu/#magyarorszag"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "predicate": "https://schema.org/category",
+      "object": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/#insurance-agency"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/rolam/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/rolam/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/rolam/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/#person"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kapcsolat/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kapcsolat/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kapcsolat/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/#contactpoint"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/blog/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/blog/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/#article",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/#article",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/#article",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/#article",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/#article",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/#article",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#webpage",
+      "predicate": "https://schema.org/mainEntity",
+      "object": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/gyik/#webpage",
+      "predicate": "https://schema.org/isPartOf",
+      "object": "https://www.debrecenbiztosito.hu/#website"
+    },
+    {
+      "subject": "https://www.debrecenbiztosito.hu/gyik/#webpage",
+      "predicate": "https://schema.org/publisher",
+      "object": "https://www.debrecenbiztosito.hu/#petangira"
+    }
+  ],
+  "note": "Edges are derived from entity-graph.jsonld; not independent evidence."
+}

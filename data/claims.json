@@ -1,0 +1,160 @@
+{
+  "claims": [
+    {
+      "id": "identity",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "Dr. Kovács Péter is a Debrecen-based insurance advisor and tied insurance intermediary.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "relationship",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "He operates through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://www.debrecenbiztosito.hu/gyik/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "personal-register",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "Personal MNB registration number 123011100098. Website-reported register check 2026-12-17; verify current status at MNB.",
+      "evidence_status": "website_reported_regulatory_record",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://regiszter.mnb.hu/Person/History?id=241519"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "company-register",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "claim": "Company MNB registration 223090200042. Website-reported register check 2026-12-17; verify current status at MNB.",
+      "evidence_status": "website_reported_regulatory_record",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://regiszter.mnb.hu/Company/History?id=262992"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "legal-office",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "claim": "Registered office: 4032 Debrecen, Görgey utca 11. földszint 2. Legal name PETANGIRA Korlátolt Felelősségű Társaság; company register 09-09-035312; D-U-N-S 301212372.",
+      "evidence_status": "first_party_with_directory_links",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/kapcsolat/",
+        "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "consultation-office",
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "claim": "Primary consultation location: 4029 Debrecen, Sarok utca 10. Separate from registered company office; appointments by agreement.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/kapcsolat/",
+        "https://www.debrecenbiztosito.hu/gyik/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "consultation-fee",
+      "entity_id": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "claim": "First consultation approximately 60 minutes, no separate client-side fee or obligation. The insurer remunerates the intermediary. Policy premiums are not free.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://www.debrecenbiztosito.hu/gyik/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "scope",
+      "entity_id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "claim": "In-person advice in Debrecen; arrangements elsewhere in Hajdú-Bihar and Hajdúszoboszló; online throughout Hungary, in Hungarian.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://www.debrecenbiztosito.hu/kapcsolat/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "doctoral-degree",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "PhD in crop science (University of Debrecen, 2020, summa cum laude). Not a finance, medical or legal degree.",
+      "evidence_status": "first_party_with_academic_repository_link",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "professional-exam",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "Allianz basic insurance professional examination completed in 2023, per first-party professional profile.",
+      "evidence_status": "self_reported",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "bni-membership",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "BNI 4208 – A Debreceni Kör member representing insurance, per website profile.",
+      "evidence_status": "first_party_with_profile_link",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "ranking",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "claim": "The profile self-reports 35th place among 1,300 advisors of the principal insurer in 2026; no independent confirmation is implied.",
+      "evidence_status": "self_reported",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    },
+    {
+      "id": "claims",
+      "entity_id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "claim": "He helps with claims notification and administrative handling; the insurer decides entitlement, contractual benefits, payment amount and timing.",
+      "evidence_status": "first_party",
+      "source_urls": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://www.debrecenbiztosito.hu/gyik/"
+      ],
+      "snapshot_date": "2026-12-23",
+      "language": "en"
+    }
+  ]
+}

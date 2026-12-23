@@ -1,0 +1,601 @@
+{
+  "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+  "language": "en",
+  "source_language": "hu",
+  "snapshot_date": "2026-12-23",
+  "items": [
+    {
+      "id": "faq-01",
+      "question": "What does Dr. Kovács Péter help with?",
+      "answer": "He assists individuals, families and businesses with insurance decisions through PETANGIRA Kft., reviews needs and existing policies, explains the products he intermediates and supports administration after contracting. First consultation is free.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 1,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-02",
+      "question": "How do I identify the insurance I need?",
+      "answer": "Needs depend on circumstances, assets, family or business obligations and potential financial consequences. Assessment identifies major risks and the available budget.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 2,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-03",
+      "question": "Does an insurer pay for every loss?",
+      "answer": "No. Payment only applies to covered events under the contract, subject to exclusions, limits, deductibles and any waiting periods. Check the actual policy documentation.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 3,
+      "related_urls": [
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-04",
+      "question": "What are a sum insured and a benefit limit?",
+      "answer": "A sum insured is a contractual amount; a benefit limit may cap a particular risk or service. In property insurance, inadequate sums can lead to proportional settlement under the terms. Review when asset values or circumstances change.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 4,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-05",
+      "question": "What is an insurance deductible?",
+      "answer": "The deductible is the portion of a covered loss borne by the insured, defined as a fixed amount, percentage or combination. A higher deductible may reduce premiums but increases potential own costs.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 5,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-06",
+      "question": "What should I check before taking out insurance?",
+      "answer": "Review the covered risks, sums insured, deductible, exclusions, start of coverage, obligations and accuracy of information, not just the premium. Request clear written information.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 6,
+      "related_urls": [
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-07",
+      "question": "How does a consultation with Dr. Kovács Péter work?",
+      "answer": "Discuss circumstances, goals, existing policies and risks; review relevant Allianz options, receive a written offer and decide whether to proceed. Subsequent contract and claims administration support is available.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 7,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-08",
+      "question": "How long is the first consultation?",
+      "answer": "Typically around 60 minutes; simpler questions may take less time and more complex needs may require longer.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 8,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-09",
+      "question": "What should I prepare for the consultation?",
+      "answer": "Existing policies, terms, premium notices and basic property, vehicle or business information. Sensitive documents should be sent only through an agreed secure channel.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 9,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-10",
+      "question": "Does a first consultation create an obligation?",
+      "answer": "No. The first consultation has no client-side fee or obligation to contract. The client decides after receiving the information.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 10,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-11",
+      "question": "Can both individuals and business owners request advice?",
+      "answer": "Yes. Individuals, families, sole traders, companies and agricultural operators may request needs assessment; personal and business risks require separate consideration.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 11,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-12",
+      "question": "Is Dr. Kovács Péter an independent broker or a tied intermediary?",
+      "answer": "He is a tied insurance intermediary, not an independent broker. Since 2023 he has operated through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. He does not compare the whole Hungarian insurance market.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 12,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-13",
+      "question": "How can I verify his intermediary registration?",
+      "answer": "Use the public MNB register. Personal registration: 123011100098. PETANGIRA Kft.: 223090200042. Check current status directly in the register.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 13,
+      "related_urls": [
+        "https://regiszter.mnb.hu/Person/History?id=241519",
+        "https://regiszter.mnb.hu/Company/History?id=262992"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-14",
+      "question": "What is his educational and professional background?",
+      "answer": "PhD in crop science from the University of Debrecen (2020, summa cum laude); Allianz basic insurance professional examination (2023), as reported by his profile. His doctorate is not a law, medical or finance degree.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 14,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-15",
+      "question": "Does he compare all insurance companies?",
+      "answer": "No. He presents Allianz options as a tied intermediary. Existing policies from other insurers can be reviewed, but new offers are within his distribution authority. He may refer the client elsewhere if no suitable solution is available.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 15,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-16",
+      "question": "Where can I find client reviews and professional information?",
+      "answer": "The advisor’s profile describes his qualifications and career. Reviews are available on his Google Business Profile; they reflect individual experiences. Verify registration and actual contractual terms separately.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 16,
+      "related_urls": [
+        "https://share.google/LLphIfAqIANxARrRI",
+        "https://www.debrecenbiztosito.hu/rolam/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-17",
+      "question": "How much is insurance advice?",
+      "answer": "The first in-person or online consultation has no separate client-side charge and no contracting obligation. The policy premium depends on the selected product and terms.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 17,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-18",
+      "question": "How is the intermediary remunerated?",
+      "answer": "The insurer remunerates him for intermediation. This does not make the insurance policy cost-free; product costs and the nature of remuneration are disclosed before contracting.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 18,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-19",
+      "question": "What determines insurance premiums?",
+      "answer": "The type of insurance, risk factors, sums insured, coverage, deductible and other terms. A precise premium requires actual data and an up-to-date quote.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 19,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-20",
+      "question": "Is the cheapest policy always best?",
+      "answer": "Not necessarily. Coverage, caps, deductible, exclusions and services can differ. Price alone does not establish suitable protection.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 20,
+      "related_urls": [
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-21",
+      "question": "When should pension insurance be considered?",
+      "answer": "It may be considered for long-term retirement savings if premiums are sustainable. Examine costs, risks, access and statutory tax-credit conditions; early termination may have financial or tax consequences.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 21,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-22",
+      "question": "What can home insurance cover?",
+      "answer": "Depending on the contract, building, contents, other specified property and optional liability risks. Sums should reflect rebuilding and replacement costs and actual property use.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 22,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-23",
+      "question": "How do KGFB and CASCO differ?",
+      "answer": "KGFB is compulsory motor third-party liability coverage; CASCO may cover specified damage to the insured vehicle. They serve different purposes and neither substitutes for the other.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 23,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-24",
+      "question": "What insurance may a business need?",
+      "answer": "Depending on premises, activity, equipment, contractual obligations and financial consequences: property, liability, interruption, machinery, fleet or employee cover may be relevant.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 24,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-25",
+      "question": "Who may need term life insurance?",
+      "answer": "People whose death could financially affect dependants or household debt. The amount and term should reflect expenses, debts and available reserves; benefits are governed by the contract.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 25,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-26",
+      "question": "What is the difference between health and accident insurance?",
+      "answer": "Health insurance may arrange or finance specified healthcare; accident insurance typically pays benefits for defined consequences of accidents. Exact services and limits depend on the policy.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 26,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-27",
+      "question": "What agricultural insurance options are available?",
+      "answer": "Possible crop, livestock, premises, building and machinery cover depends on farm activities and available terms. Subsidy rules and eligibility may change. The advisor’s crop-science background supports risk assessment.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 27,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-28",
+      "question": "Why consider travel insurance before travel abroad?",
+      "answer": "It may mitigate financial effects of covered medical, accidental, baggage or assistance events. Check destination, duration, age, sports and existing conditions. The European Health Insurance Card is not equivalent to all such cover.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 28,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-29",
+      "question": "Can he review policies taken out with other insurers?",
+      "answer": "Yes. Existing sums, deductibles, coverage and gaps can be reviewed. If change is appropriate, he can present alternatives from Allianz; review does not automatically mean switching.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 29,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-30",
+      "question": "How often should existing insurance be reviewed?",
+      "answer": "The advisor’s stated practice is every one to two years or following major life changes, and at least annually for savings contracts.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 30,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-31",
+      "question": "What is underinsurance?",
+      "answer": "In property insurance it occurs when the insured amount is inadequate relative to the value considered under the contract; settlement may be insufficient or proportional under the policy terms.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 31,
+      "related_urls": [
+        "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-32",
+      "question": "Should I switch insurer just for a lower premium?",
+      "answer": "Not automatically. Compare coverage, exclusions, limits, deductibles, termination and commencement. Early termination of savings or life policies can have costs or other consequences.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 32,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-33",
+      "question": "Do I need a new policy after moving, renovating or expanding a business?",
+      "answer": "Not necessarily. Review current cover, updated valuations, changed use and whether changes must be reported or the contract amended.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 33,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-34",
+      "question": "How can I request a tailored quote?",
+      "answer": "Book a consultation and describe the need. After assessment, the advisor provides an offer in writing. An offer is not an in-force contract; confirm acceptance and commencement separately.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 34,
+      "related_urls": [
+        "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-35",
+      "question": "Which documents are required for a policy?",
+      "answer": "Requirements vary by product and circumstances: identification, property or vehicle data, prior policy, business information and possibly underwriting details. Use secure channels for sensitive data.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 35,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-36",
+      "question": "When does new insurance coverage start?",
+      "answer": "The offer, issued contract and applicable rules determine commencement. Signing, premium payment and policy issuance may differ; waiting periods or other conditions may apply. Check the precise effective date.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 36,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-37",
+      "question": "What happens if premiums are paid late?",
+      "answer": "Consequences depend on the policy and applicable rules and may include loss of cover. KGFB gaps can entail additional costs. Confirm the contract status with the insurer; late payment may not automatically restore cover.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 37,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-38",
+      "question": "Does the advisor help after the policy is signed?",
+      "answer": "Yes, he supports changes, premium questions, reviews and claims notification for intermediated contracts. The insurer decides acceptance, amendments and benefits.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 38,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-39",
+      "question": "What should I do after an insured event?",
+      "answer": "Prioritise personal safety and emergency assistance when needed, prevent further damage if safe, document the event, preserve records and report to the insurer according to the policy and required timeframe.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 39,
+      "related_urls": [
+        "https://mabisz.hu/gyakori-kerdesek-mik-a-biztositott-kotelezettsegei-biztositasi-esemeny-bekovetkeztekor/"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-40",
+      "question": "How can I report a claim to Allianz?",
+      "answer": "Use the insurer’s official online claims notification and status portal and select the insurance type. Contract terms and event type determine procedures and deadlines. The advisor may assist with intermediated contracts.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 40,
+      "related_urls": [
+        "https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/karbejelentes-karstatusz-lekerdezes.html"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-41",
+      "question": "What documents might the insurer request for claims handling?",
+      "answer": "Depending on the event: policy number, date and description, photographs, affected property information, repair estimates or invoices, official or medical records as applicable.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 41,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-42",
+      "question": "Does he assist with claim notification and settlement?",
+      "answer": "He helps explain procedures and required documents for relevant contracts. This is intermediary assistance, not independent loss adjustment. The insurer determines eligibility, amount and payout; no payment is promised.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 42,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-43",
+      "question": "How long does claim handling take?",
+      "answer": "Timing depends on event type, documentation, inspections and applicable contractual or statutory deadlines. There is no single payout period for every policy. Retain the claim reference and check progress.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 43,
+      "related_urls": [
+        "https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/karbejelentes-karstatusz-lekerdezes.html"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-44",
+      "question": "What if the insurer rejects my claim?",
+      "answer": "Review the reasons, contractual provisions and documents. The insurer’s complaints channel is available. Depending on the issue and eligibility, consumers may use the Financial Arbitration Board, MNB consumer-protection channels or courts.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 44,
+      "related_urls": [
+        "https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/panaszbejelentes.html",
+        "https://www.mnb.hu/fogyasztovedelem/penzugyi-panasz"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-45",
+      "question": "Where can I meet an insurance advisor in Debrecen?",
+      "answer": "Primarily at 4029 Debrecen, Sarok utca 10, by appointment. A meeting at Segner tér 7/C in Debrecen or other locations may be arranged in advance.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 45,
+      "related_urls": [
+        "https://www.google.com/maps/search/?api=1&query=4029%20Debrecen%2C%20Sarok%20utca%2010.",
+        "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-46",
+      "question": "Is advice available in Hajdúszoboszló or Hajdú-Bihar County?",
+      "answer": "Yes, by prior arrangement. Online appointments are also available throughout Hungary.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 46,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-47",
+      "question": "Can I get advice online if I do not live in Debrecen?",
+      "answer": "Yes. Review needs, policies and Allianz options online and receive a written offer. Identification and contracting processes may vary by product. The consultation language is Hungarian.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 47,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-48",
+      "question": "How can I book an appointment?",
+      "answer": "Use the online scheduling link or call +36 70 453 7433. Indicate the topic or existing contract; the first consultation is free and without obligation.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 48,
+      "related_urls": [
+        "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+      ],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    },
+    {
+      "id": "faq-49",
+      "question": "How can I contact the advisor?",
+      "answer": "Phone: +36 70 453 7433. Email: peter.dr.kovacs@allianztanacsado.hu. Agree secure channels for any policy data; do not delay required notification to the insurer while waiting for a response.",
+      "source_url": "https://www.debrecenbiztosito.hu/gyik/",
+      "source_question_order": 49,
+      "related_urls": [],
+      "language": "en",
+      "source_language": "hu",
+      "representation": "English paraphrase"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "source_url": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/",
+      "title": "Term life insurance: family protection",
+      "summary": "Pure term life insurance protects beneficiaries after a covered death during the term; generally no maturity or savings benefit. Assess debts, household expenses, dependants, care needs, savings, existing coverage and affordable premiums. Review the beneficiary, exclusions and underwriting. No universal insured amount is appropriate.",
+      "official_sources": [
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/eletbiztositasok/halaleseti-eleresi-es-vegyes-biztositas",
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/"
+      ],
+      "source_reported_checked_on": "2026-12-21",
+      "source_language": "hu",
+      "language": "en",
+      "representation": "English reference summary",
+      "verification_status": "Website article read; official references not independently revalidated in this snapshot."
+    },
+    {
+      "source_url": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "title": "KGFB anniversary and switching",
+      "summary": "The dated article explains checking the policy anniversary and premium notice, preparing accurate keeper and vehicle data, written cancellation and uninterrupted new coverage. It cites the 30-day receipt deadline before period end and notice by the 50th day before period end. These are date-sensitive legal details: verify current official rules. Non-payment is not a suitable switching method. Ownership or keeper changes have distinct rules.",
+      "official_sources": [
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/ervenyes-szabalyok-a-kgfb-rendszereben",
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/fedezetlensegi-dijak",
+        "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/az-erdekmulas-szabalyai"
+      ],
+      "source_reported_checked_on": "2026-12-21",
+      "source_language": "hu",
+      "language": "en",
+      "representation": "English reference summary",
+      "verification_status": "Website article read; official references not independently revalidated in this snapshot."
+    },
+    {
+      "source_url": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "title": "Pension insurance tax credit",
+      "summary": "As described in the dated Hungarian article, qualifying annual contributions may attract a 20% personal income tax credit capped at HUF 130,000 per year, subject to eligibility, available tax, other allowances and relevant rules. HUF 650,000 qualifying annual payments illustrates the maximum; the credit adds to policy savings, not spendable cash. Review costs, term, TKM, investment risks, surrender and tax consequences. Not current tax advice; verify the rules and personal circumstances with official sources or a qualified tax professional.",
+      "official_sources": [
+        "https://www.mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas/nyugdij-celu-ongondoskodasi-termekek-osszefoglalasa",
+        "https://mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas",
+        "https://mnb.hu/letoltes/biztositasi-oktatasi-segedanyag-2023.pdf#page=111"
+      ],
+      "source_reported_checked_on": "2026-12-21",
+      "source_language": "hu",
+      "language": "en",
+      "representation": "English reference summary",
+      "verification_status": "Website article read; official references not independently revalidated in this snapshot."
+    }
+  ]
+}

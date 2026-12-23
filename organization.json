@@ -1,0 +1,210 @@
+{
+  "organization": {
+    "@id": "https://www.debrecenbiztosito.hu/#petangira",
+    "@type": "Organization",
+    "name": "PETANGIRA Kft.",
+    "legalName": "PETANGIRA Korlátolt Felelősségű Társaság",
+    "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+    "taxID": "32329021-2-09",
+    "duns": "301212372",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Görgey utca 11. földszint 2.",
+      "addressLocality": "Debrecen",
+      "postalCode": "4032",
+      "addressRegion": "Hajdú-Bihar",
+      "addressCountry": "HU"
+    },
+    "legalAddress": {
+      "@type": "PostalAddress",
+      "streetAddress": "Görgey utca 11. földszint 2.",
+      "addressLocality": "Debrecen",
+      "postalCode": "4032",
+      "addressRegion": "Hajdú-Bihar",
+      "addressCountry": "HU"
+    },
+    "location": {
+      "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+    },
+    "contactPoint": {
+      "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+    },
+    "sameAs": [
+      "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD"
+    ],
+    "description": "Hungarian limited liability company through which Dr. Kovács Péter conducts tied insurance intermediation on behalf of Allianz Hungária Zrt.",
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "MNB insurance intermediary registration number",
+        "value": "223090200042",
+        "url": "https://regiszter.mnb.hu/Company/History?id=262992"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Hungarian company registration number",
+        "value": "09-09-035312"
+      }
+    ],
+    "subjectOf": [
+      {
+        "@type": "WebPage",
+        "url": "https://regiszter.mnb.hu/Company/History?id=262992",
+        "name": "MNB company intermediary register"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://www.dnb.com/hu-hu/cegkereso/vallalati-profilok.petangira_korl%2525C3%2525A1tolt_felel%2525C5%252591ss%2525C3%2525A9g%2525C5%2525B1_t%2525C3%2525A1rsas%2525C3%2525A1g.509ca9f84a46097206ca5165e47f39ca.html",
+        "name": "Dun & Bradstreet company profile"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://creditonline.hu/hu/petangira-kft/0909035312b",
+        "name": "CreditOnline company information"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://webshop.opten.hu/petangira-kft-e18812997.html",
+        "name": "OPTEN company information"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    }
+  },
+  "principal_insurer": {
+    "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria",
+    "@type": "Organization",
+    "name": "Allianz Hungária Zrt.",
+    "url": "https://www.allianz.hu/hu_HU/",
+    "description": "The insurer named by the website as the principal whose products the tied intermediary distributes."
+  },
+  "local_office": {
+    "@id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+    "@type": [
+      "LocalBusiness",
+      "InsuranceAgency",
+      "FinancialService"
+    ],
+    "name": "Dr. Kovács Péter biztosítási tanácsadó",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sarok utca 10.",
+      "addressLocality": "Debrecen",
+      "postalCode": "4029",
+      "addressRegion": "Hajdú-Bihar",
+      "addressCountry": "HU"
+    },
+    "containedInPlace": {
+      "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+    },
+    "hasMap": [
+      "https://www.google.com/maps/search/?api=1&query=Dr.%20Kov%C3%A1cs%20P%C3%A9ter%20biztos%C3%ADt%C3%A1si%20tan%C3%A1csad%C3%B3&query_place_id=ChIJBUh6UZrwaw4RH8eU8Ru7isk",
+      "https://www.google.com/maps?cid=14522625677101156127",
+      "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+    ],
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Google Place ID",
+        "value": "ChIJBUh6UZrwaw4RH8eU8Ru7isk"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Google CID",
+        "value": "14522625677101156127",
+        "url": "https://www.google.com/maps?cid=14522625677101156127"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Google KGMID",
+        "value": "/g/11w839x9fr",
+        "url": "https://www.google.hu/search?kgmid=%2Fg%2F11w839x9fr&hl=hu-HU&q=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Apple Maps Place ID",
+        "value": "IEE6CDADE709314F9",
+        "url": "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+      }
+    ],
+    "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+    "parentOrganization": {
+      "@id": "https://www.debrecenbiztosito.hu/#petangira"
+    },
+    "telephone": "+36 70 453 7433",
+    "email": "peter.dr.kovacs@allianztanacsado.hu",
+    "contactPoint": {
+      "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+    },
+    "areaServed": [
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      {
+        "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.53807,
+      "longitude": 21.63304
+    },
+    "image": "https://www.debrecenbiztosito.hu/wp-content/uploads/2026/12/Kovacs-Peter-elegans-kivagott-portreja.png",
+    "alternateName": "Dr. Kovács Péter – Insurance Advisor",
+    "description": "Customer consultation office operated within PETANGIRA Kft. at 4029 Debrecen, Sarok utca 10. Not a separate legal entity or an independent brokerage. In-person appointments by prior agreement.",
+    "feesAndCommissionsSpecification": "No separate client-side consultation or intermediary handling fee is charged according to the website. Intermediary remuneration is paid by the insurer; premiums depend on the specific policy.",
+    "subjectOf": [
+      {
+        "@type": "WebPage",
+        "url": "https://debrecen.cylex.hu/ceg-info/dr--kov%c3%a1cs-p%c3%a9ter-biztos%c3%adt%c3%a1si-tan%c3%a1csad%c3%b3-1276249.html",
+        "name": "Cylex local business listing"
+      }
+    ],
+    "sameAs": [
+      "https://www.google.com/maps?cid=14522625677101156127",
+      "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+    ],
+    "hasOfferCatalog": {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+    }
+  },
+  "professional_network": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor",
+      "@type": "Organization",
+      "name": "BNI 4208 – A Debreceni Kör",
+      "parentOrganization": {
+        "@id": "https://www.debrecenbiztosito.hu/#bni-global"
+      },
+      "member": {
+        "@id": "https://www.debrecenbiztosito.hu/#person"
+      },
+      "location": {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      "description": "Local BNI business networking chapter in Debrecen; the advisor represents the insurance field."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#bni-global",
+      "@type": "Organization",
+      "name": "Business Network International (BNI)",
+      "url": "https://www.bni.com/",
+      "sameAs": "https://www.wikidata.org/entity/Q634723"
+    }
+  ],
+  "regulator": {
+    "@id": "https://www.debrecenbiztosito.hu/#mnb",
+    "@type": "Organization",
+    "name": "Magyar Nemzeti Bank",
+    "url": "https://www.mnb.hu/",
+    "sameAs": "https://www.wikidata.org/entity/Q774636",
+    "alternateName": "Magyar Nemzeti Bank (Central Bank of Hungary)"
+  }
+}

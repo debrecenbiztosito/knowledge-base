@@ -1,0 +1,1817 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#person",
+      "@type": "Person",
+      "name": "Dr. Kovács Péter",
+      "honorificPrefix": "Dr.",
+      "givenName": "Péter",
+      "familyName": "Kovács",
+      "url": "https://www.debrecenbiztosito.hu/rolam/",
+      "telephone": "+36 70 453 7433",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "sameAs": [
+        "https://www.linkedin.com/in/dr-kov%C3%A1cs-p%C3%A9ter-950b0744a/",
+        "https://www.facebook.com/drkovacs.biztositas/",
+        "https://www.tiktok.com/@biztonsagosjovoszakerto",
+        "https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=authors10052564",
+        "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs"
+      ],
+      "image": "https://www.debrecenbiztosito.hu/wp-content/uploads/2026/12/Kovacs-Peter-professzionalis-irodai-portreja.png",
+      "worksFor": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "affiliation": {
+        "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+      },
+      "alumniOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+      },
+      "workLocation": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.debrecenbiztosito.hu/rolam/#webpage"
+      },
+      "hasOccupation": {
+        "@id": "https://www.debrecenbiztosito.hu/#fuggo-biztositaskozvetito-foglalkozas"
+      },
+      "memberOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor"
+      },
+      "hasCredential": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#phd-oklevel"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#biztositasszakmai-alapvizsga"
+        }
+      ],
+      "description": "Insurance advisor and tied insurance intermediary in Debrecen, Hungary. Has worked through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. since 2023, offering one insurer’s products rather than an independent market comparison. Earned a PhD in crop science at the University of Debrecen in 2020, summa cum laude; this is not a degree in law, medicine or finance.",
+      "jobTitle": [
+        "Insurance advisor",
+        "Tied insurance intermediary",
+        "Senior advisor (Főtanácsos)"
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "MNB insurance intermediary registration number",
+        "value": "123011100098",
+        "url": "https://regiszter.mnb.hu/Person/History?id=241519"
+      },
+      "knowsLanguage": {
+        "@type": "Language",
+        "name": "Hungarian",
+        "alternateName": "hu"
+      },
+      "award": "Leading representative title for 2024 performance, as reported on the advisor’s profile.",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "url": "https://regiszter.mnb.hu/Person/History?id=241519",
+          "name": "MNB personal intermediary register"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs",
+          "name": "BNI member profile"
+        }
+      ],
+      "knowsAbout": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-kgfb"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-casco"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-uzemszunet-biztositas"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#petangira",
+      "@type": "Organization",
+      "name": "PETANGIRA Kft.",
+      "legalName": "PETANGIRA Korlátolt Felelősségű Társaság",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+      "taxID": "32329021-2-09",
+      "duns": "301212372",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Görgey utca 11. földszint 2.",
+        "addressLocality": "Debrecen",
+        "postalCode": "4032",
+        "addressRegion": "Hajdú-Bihar",
+        "addressCountry": "HU"
+      },
+      "legalAddress": {
+        "@type": "PostalAddress",
+        "streetAddress": "Görgey utca 11. földszint 2.",
+        "addressLocality": "Debrecen",
+        "postalCode": "4032",
+        "addressRegion": "Hajdú-Bihar",
+        "addressCountry": "HU"
+      },
+      "location": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "contactPoint": {
+        "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+      },
+      "sameAs": [
+        "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD"
+      ],
+      "description": "Hungarian limited liability company through which Dr. Kovács Péter conducts tied insurance intermediation on behalf of Allianz Hungária Zrt.",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "MNB insurance intermediary registration number",
+          "value": "223090200042",
+          "url": "https://regiszter.mnb.hu/Company/History?id=262992"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Hungarian company registration number",
+          "value": "09-09-035312"
+        }
+      ],
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "url": "https://regiszter.mnb.hu/Company/History?id=262992",
+          "name": "MNB company intermediary register"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.dnb.com/hu-hu/cegkereso/vallalati-profilok.petangira_korl%2525C3%2525A1tolt_felel%2525C5%252591ss%2525C3%2525A9g%2525C5%2525B1_t%2525C3%2525A1rsas%2525C3%2525A1g.509ca9f84a46097206ca5165e47f39ca.html",
+          "name": "Dun & Bradstreet company profile"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://creditonline.hu/hu/petangira-kft/0909035312b",
+          "name": "CreditOnline company information"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://webshop.opten.hu/petangira-kft-e18812997.html",
+          "name": "OPTEN company information"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "@type": [
+        "LocalBusiness",
+        "InsuranceAgency",
+        "FinancialService"
+      ],
+      "name": "Dr. Kovács Péter biztosítási tanácsadó",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sarok utca 10.",
+        "addressLocality": "Debrecen",
+        "postalCode": "4029",
+        "addressRegion": "Hajdú-Bihar",
+        "addressCountry": "HU"
+      },
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      "hasMap": [
+        "https://www.google.com/maps/search/?api=1&query=Dr.%20Kov%C3%A1cs%20P%C3%A9ter%20biztos%C3%ADt%C3%A1si%20tan%C3%A1csad%C3%B3&query_place_id=ChIJBUh6UZrwaw4RH8eU8Ru7isk",
+        "https://www.google.com/maps?cid=14522625677101156127",
+        "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google Place ID",
+          "value": "ChIJBUh6UZrwaw4RH8eU8Ru7isk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google CID",
+          "value": "14522625677101156127",
+          "url": "https://www.google.com/maps?cid=14522625677101156127"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google KGMID",
+          "value": "/g/11w839x9fr",
+          "url": "https://www.google.hu/search?kgmid=%2Fg%2F11w839x9fr&hl=hu-HU&q=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Apple Maps Place ID",
+          "value": "IEE6CDADE709314F9",
+          "url": "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+        }
+      ],
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+      "parentOrganization": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "telephone": "+36 70 453 7433",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "contactPoint": {
+        "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 47.53807,
+        "longitude": 21.63304
+      },
+      "image": "https://www.debrecenbiztosito.hu/wp-content/uploads/2026/12/Kovacs-Peter-elegans-kivagott-portreja.png",
+      "alternateName": "Dr. Kovács Péter – Insurance Advisor",
+      "description": "Customer consultation office operated within PETANGIRA Kft. at 4029 Debrecen, Sarok utca 10. Not a separate legal entity or an independent brokerage. In-person appointments by prior agreement.",
+      "feesAndCommissionsSpecification": "No separate client-side consultation or intermediary handling fee is charged according to the website. Intermediary remuneration is paid by the insurer; premiums depend on the specific policy.",
+      "subjectOf": [
+        {
+          "@type": "WebPage",
+          "url": "https://debrecen.cylex.hu/ceg-info/dr--kov%c3%a1cs-p%c3%a9ter-biztos%c3%adt%c3%a1si-tan%c3%a1csad%c3%b3-1276249.html",
+          "name": "Cylex local business listing"
+        }
+      ],
+      "sameAs": [
+        "https://www.google.com/maps?cid=14522625677101156127",
+        "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria",
+      "@type": "Organization",
+      "name": "Allianz Hungária Zrt.",
+      "url": "https://www.allianz.hu/hu_HU/",
+      "description": "The insurer named by the website as the principal whose products the tied intermediary distributes."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "@type": "ContactPoint",
+      "telephone": "+36 70 453 7433",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+      "availableLanguage": "Hungarian",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "contactType": "Insurance advice and appointment scheduling"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "@type": "Service",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas"
+      },
+      "name": "Insurance advice and tied insurance intermediation",
+      "serviceType": "Insurance advice and intermediation",
+      "description": "Needs assessment, review of existing contracts, explanation of solutions from Allianz Hungária Zrt., written offers and administrative support. In-person appointments in Debrecen and by arrangement in the region; online throughout Hungary.",
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#elso-biztositasi-konzultacio",
+      "@type": "Service",
+      "url": "https://www.debrecenbiztosito.hu/rolam/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Initial insurance consultation",
+      "serviceType": "Insurance needs assessment",
+      "description": "Typically around 60 minutes. Existing policies, circumstances, needs, goals and risks are reviewed. No separate client fee and no commitment to take out a policy. Insurance premiums and costs are contract-specific.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "HUF",
+        "description": "Initial consultation only; not an insurance premium."
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus",
+      "@type": "OfferCatalog",
+      "name": "Insurance advisory services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#website",
+      "@type": "WebSite",
+      "url": "https://www.debrecenbiztosito.hu/",
+      "name": "Dr. Kovács Péter – Insurance Advisor",
+      "inLanguage": "hu",
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "about": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#person"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#fuggo-biztositaskozvetito-foglalkozas",
+      "@type": "Occupation",
+      "name": "Insurance advisor – tied insurance intermediary",
+      "description": "Needs assessment, risk review, explanation of the principal insurer’s products and administrative support."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#phd-oklevel",
+      "@type": "EducationalOccupationalCredential",
+      "recognizedBy": {
+        "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+      },
+      "educationalLevel": {
+        "@type": "DefinedTerm",
+        "name": "Doctor of Philosophy (PhD)",
+        "sameAs": "https://www.wikidata.org/entity/Q752297"
+      },
+      "name": "PhD in crop science",
+      "credentialCategory": "Doctoral degree (PhD)",
+      "description": "Awarded in 2020 by the University of Debrecen, summa cum laude. Not a law, medical or finance qualification."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasszakmai-alapvizsga",
+      "@type": "EducationalOccupationalCredential",
+      "recognizedBy": {
+        "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+      },
+      "name": "Allianz basic insurance professional examination",
+      "credentialCategory": "Insurance professional basic examination",
+      "description": "Completed in 2023, according to the advisor’s public profile."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#bni-debreceni-kor",
+      "@type": "Organization",
+      "name": "BNI 4208 – A Debreceni Kör",
+      "parentOrganization": {
+        "@id": "https://www.debrecenbiztosito.hu/#bni-global"
+      },
+      "member": {
+        "@id": "https://www.debrecenbiztosito.hu/#person"
+      },
+      "location": {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      "description": "Local BNI business networking chapter in Debrecen; the advisor represents the insurance field."
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#bni-global",
+      "@type": "Organization",
+      "name": "Business Network International (BNI)",
+      "url": "https://www.bni.com/",
+      "sameAs": "https://www.wikidata.org/entity/Q634723"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#mnb",
+      "@type": "Organization",
+      "name": "Magyar Nemzeti Bank",
+      "url": "https://www.mnb.hu/",
+      "sameAs": "https://www.wikidata.org/entity/Q774636",
+      "alternateName": "Magyar Nemzeti Bank (Central Bank of Hungary)"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem",
+      "@type": "CollegeOrUniversity",
+      "url": "https://unideb.hu/",
+      "sameAs": "https://www.wikidata.org/entity/Q903092",
+      "name": "University of Debrecen",
+      "alternateName": "Debreceni Egyetem"
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678",
+      "name": "Increasing maize yield security through the rationalisation of agrotechnical factors on chernozem soil",
+      "datePublished": "2020",
+      "author": {
+        "@id": "https://www.debrecenbiztosito.hu/#person"
+      },
+      "@id": "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678",
+      "alternateName": "A kukorica termésbiztonságának növelése agrotechnikai tényezők racionalizálásával csernozjom talajon",
+      "inLanguage": "hu"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#magyarorszag",
+      "@type": "Country",
+      "sameAs": "https://www.wikidata.org/entity/Q28",
+      "name": "Hungary"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar",
+      "@type": "AdministrativeArea",
+      "sameAs": "https://www.wikidata.org/entity/Q185368",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+      },
+      "name": "Hajdú-Bihar County"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#debrecen",
+      "@type": "City",
+      "sameAs": "https://www.wikidata.org/entity/Q79880",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      "name": "Debrecen"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo",
+      "@type": "City",
+      "sameAs": "https://www.wikidata.org/entity/Q830404",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      "name": "Hajdúszoboszló"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q43183",
+      "name": "Insurance",
+      "alternateName": "Biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2064047",
+      "name": "Home insurance",
+      "alternateName": "Lakásbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1068361",
+      "name": "Motor insurance",
+      "alternateName": "Gépjármű-biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vagyonbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2868302",
+      "name": "Property insurance",
+      "alternateName": "Vagyonbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-felelossegbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q992350",
+      "name": "Liability insurance",
+      "alternateName": "Felelősségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q626608",
+      "name": "Life insurance",
+      "alternateName": "Életbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q334911",
+      "name": "Health insurance",
+      "alternateName": "Egészségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-balesetbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2493211",
+      "name": "Accident insurance",
+      "alternateName": "Balesetbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1270407",
+      "name": "Travel insurance",
+      "alternateName": "Utasbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas",
+      "@type": "DefinedTerm",
+      "name": "Pension insurance",
+      "alternateName": "Nyugdíjbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Business insurance",
+      "alternateName": "Vállalkozói biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Agricultural insurance",
+      "alternateName": "Mezőgazdasági biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kgfb",
+      "@type": "DefinedTerm",
+      "name": "Compulsory motor third-party liability insurance (KGFB)",
+      "alternateName": "Kötelező gépjármű-felelősségbiztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-casco",
+      "@type": "DefinedTerm",
+      "name": "CASCO motor own-damage insurance",
+      "alternateName": "CASCO biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzemszunet-biztositas",
+      "@type": "DefinedTerm",
+      "name": "Business interruption insurance",
+      "alternateName": "Üzemszünet-biztosítás"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatkezeles",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q189447",
+      "name": "Risk management",
+      "alternateName": "Kockázatkezelés"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-kockazatfelmeres",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q1058438",
+      "name": "Risk assessment",
+      "alternateName": "Kockázatfelmérés"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-biztositasi-kotveny",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q977871",
+      "name": "Insurance policy",
+      "alternateName": "Biztosítási kötvény"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#tema-uzleti-kapcsolatepites",
+      "@type": "DefinedTerm",
+      "sameAs": "https://www.wikidata.org/entity/Q2360816",
+      "name": "Business networking",
+      "alternateName": "Üzleti kapcsolatépítés"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "@type": "Service",
+      "name": "Pension insurance advice and intermediation",
+      "serviceType": "Pension insurance",
+      "description": "Assessment of retirement savings goals, affordable ongoing premiums, term, costs, risks, access to savings and applicable tax-credit conditions.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-nyugdijbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "@type": "Service",
+      "name": "Home insurance advice and intermediation",
+      "serviceType": "Home insurance",
+      "description": "Review of property and contents coverage, rebuilding values and underinsurance for homes, apartments, condominiums and holiday homes.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-lakasbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "@type": "Service",
+      "name": "Motor insurance (KGFB and CASCO) advice and intermediation",
+      "serviceType": "Motor insurance (KGFB and CASCO)",
+      "description": "Review of compulsory motor third-party liability insurance and CASCO own-damage insurance terms, premiums, deductibles and coverage.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-gepjarmubiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "@type": "Service",
+      "name": "Business insurance advice and intermediation",
+      "serviceType": "Business insurance",
+      "description": "Assessment of business property, liability and interruption risks.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-vallalkozoi-biztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "@type": "Service",
+      "name": "Life insurance advice and intermediation",
+      "serviceType": "Life insurance",
+      "description": "Review of protection and savings-related life insurance options based on household needs and obligations.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-eletbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "@type": "Service",
+      "name": "Health and accident insurance advice and intermediation",
+      "serviceType": "Health and accident insurance",
+      "description": "Review of private healthcare access and financial protection for specified illness or accidental injury events.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-egeszsegbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "@type": "Service",
+      "name": "Agricultural insurance advice and intermediation",
+      "serviceType": "Agricultural insurance",
+      "description": "Assessment of agricultural operations, production risks and possible insurance coverages.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-mezogazdasagi-biztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "@type": "Service",
+      "name": "Travel insurance advice and intermediation",
+      "serviceType": "Travel insurance",
+      "description": "Review of travel-related risk and applicable coverage for holidays, business travel or sport.",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "category": {
+        "@id": "https://www.debrecenbiztosito.hu/#tema-utasbiztositas"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+          },
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online consultation by appointment",
+          "serviceUrl": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles"
+        }
+      ],
+      "audience": [
+        {
+          "@type": "Audience",
+          "audienceType": "Individuals and families"
+        },
+        {
+          "@type": "BusinessAudience",
+          "audienceType": "Businesses where applicable"
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#webpage",
+      "@type": "WebPage",
+      "name": "Insurance advisor in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/",
+      "description": "Dr. Kovács Péter provides tied insurance intermediation through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. He offers in-person and online appointments, needs assessment, policy reviews, written offers and after-sales administrative support. Key services include pension, home, motor, business, life, health and accident, agricultural and travel insurance. The website describes three practical examples: inappropriate home insurance for a medical office, underinsurance in a home policy, and a CASCO deductible calculation.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/rolam/#webpage",
+      "@type": "ProfilePage",
+      "name": "About Dr. Kovács Péter",
+      "url": "https://www.debrecenbiztosito.hu/rolam/",
+      "description": "Professional profile: crop-science PhD in 2020, Allianz basic insurance examination in 2023, tied intermediation since 2023, BNI 4208 – A Debreceni Kör membership, written offers, needs and risk assessment, policy reviews and claims support. The website attributes the 2024 leading representative title and 2026 senior advisor title to professional performance. The website reports a ranking of 35 among 1,300 advisors in 2026 as self-reported, not independently verified. Not an independent broker or a holder of a finance, medical or law doctorate.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#person"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/#webpage",
+      "@type": "CollectionPage",
+      "name": "Insurance services",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/",
+      "description": "Eight fields of insurance and the first consultation. Reviews cover premiums, sums insured, limits, exclusions and deductibles. Individual and business needs are assessed; Allianz products are offered within the intermediary’s authority. The first consultation is free and does not commit the customer.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/kapcsolat/#webpage",
+      "@type": "ContactPage",
+      "name": "Contact and booking",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+      "description": "Primary consultation location: 4029 Debrecen, Sarok utca 10. Prior appointment required. Phone +36 70 453 7433; email peter.dr.kovacs@allianztanacsado.hu. Online and agreed regional appointments are available. The company registered office at Görgey utca 11 is distinct from the consultation office. Booking: https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/blog/#webpage",
+      "@type": "CollectionPage",
+      "name": "Insurance knowledge and articles",
+      "url": "https://www.debrecenbiztosito.hu/blog/",
+      "description": "Index of published Hungarian insurance guidance. Three articles at the 2026-12-23 snapshot: family protection through term life insurance, KGFB switching at policy anniversary, and pension insurance tax credits. For current terms and statutory conditions refer to the original and official sources.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/#article",
+      "@type": "Article",
+      "name": "Term life insurance: how much family protection may be needed?",
+      "url": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/",
+      "description": "Educational content about assessing the financial consequences of death for dependants and the household. Consider obligations, expenditure, accessible reserves and existing cover; this is not a personalised recommendation.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntityOfPage": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/#article",
+      "@type": "Article",
+      "name": "KGFB anniversary: when and how can an insurer be changed?",
+      "url": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "description": "Educational content about reviewing compulsory motor liability insurance and switching at the contract anniversary. Verify current cancellation rules, acceptance and coverage continuity before changing insurers.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntityOfPage": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/#article",
+      "@type": "Article",
+      "name": "Pension insurance tax credit: how does the 20% work?",
+      "url": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "description": "Educational content on tax credits linked to qualifying pension insurance. Eligibility, applicable limits, costs, access conditions and rules may change. Consult current official tax information before acting.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntityOfPage": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Pension insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/",
+      "description": "Assessment of retirement savings goals, affordable ongoing premiums, term, costs, risks, access to savings and applicable tax-credit conditions. Long-term savings; premium sustainability; traditional and investment-linked structures; costs and surrender effects; tax-credit eligibility subject to current rules and individual circumstances.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Home insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/",
+      "description": "Review of property and contents coverage, rebuilding values and underinsurance for homes, apartments, condominiums and holiday homes. Building versus contents; actual use of property; rebuilding and replacement values; liability coverage; exclusions, deductibles, limits, renovation and claims documentation.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Motor insurance (KGFB and CASCO) in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/",
+      "description": "Review of compulsory motor third-party liability insurance and CASCO own-damage insurance terms, premiums, deductibles and coverage. KGFB and CASCO have distinct purposes; coverage start, anniversary, vehicle purchase, switch conditions, exclusions and deductibles; fleet or special vehicle needs.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Business insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/",
+      "description": "Assessment of business property, liability and interruption risks. Business premises, machinery, equipment, inventories, fleets and operational risks; general and professional liability; covered interruption; employee-related protection; tailored coverage depends on the business activity.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Life insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/",
+      "description": "Review of protection and savings-related life insurance options based on household needs and obligations. Term life versus savings-related policies; household income and expenditure; loans, dependants, term, beneficiaries, underwriting, exclusions and reviewing existing coverage.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Health and accident insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/",
+      "description": "Review of private healthcare access and financial protection for specified illness or accidental injury events. Healthcare service financing versus fixed benefits; provider network, coordination, limits, approvals, waiting periods, exclusions; individual or group cover. Does not replace medical care or public health insurance.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Agricultural insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/",
+      "description": "Assessment of agricultural operations, production risks and possible insurance coverages. Crop and weather exposure, livestock, farm buildings, machinery, liability and interruption; crop types, acreage, yields, damage thresholds and deductibles; subsidy eligibility and availability require current verification.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#webpage",
+      "@type": "WebPage",
+      "name": "Travel insurance in Debrecen",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/",
+      "description": "Review of travel-related risk and applicable coverage for holidays, business travel or sport. Emergency medical expenses, accident benefits, baggage, assistance; destinations, duration, activities, existing conditions, age, territorial limits; verify policy conditions before travelling.",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/gyik/#webpage",
+      "@type": "FAQPage",
+      "url": "https://www.debrecenbiztosito.hu/gyik/",
+      "name": "Frequently asked questions",
+      "inLanguage": "hu",
+      "isPartOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Dr. Kovács Péter help with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "He assists individuals, families and businesses with insurance decisions through PETANGIRA Kft., reviews needs and existing policies, explains the products he intermediates and supports administration after contracting. First consultation is free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I identify the insurance I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Needs depend on circumstances, assets, family or business obligations and potential financial consequences. Assessment identifies major risks and the available budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an insurer pay for every loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Payment only applies to covered events under the contract, subject to exclusions, limits, deductibles and any waiting periods. Check the actual policy documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are a sum insured and a benefit limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A sum insured is a contractual amount; a benefit limit may cap a particular risk or service. In property insurance, inadequate sums can lead to proportional settlement under the terms. Review when asset values or circumstances change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an insurance deductible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The deductible is the portion of a covered loss borne by the insured, defined as a fixed amount, percentage or combination. A higher deductible may reduce premiums but increases potential own costs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I check before taking out insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review the covered risks, sums insured, deductible, exclusions, start of coverage, obligations and accuracy of information, not just the premium. Request clear written information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a consultation with Dr. Kovács Péter work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discuss circumstances, goals, existing policies and risks; review relevant Allianz options, receive a written offer and decide whether to proceed. Subsequent contract and claims administration support is available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is the first consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typically around 60 minutes; simpler questions may take less time and more complex needs may require longer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I prepare for the consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Existing policies, terms, premium notices and basic property, vehicle or business information. Sensitive documents should be sent only through an agreed secure channel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a first consultation create an obligation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The first consultation has no client-side fee or obligation to contract. The client decides after receiving the information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can both individuals and business owners request advice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Individuals, families, sole traders, companies and agricultural operators may request needs assessment; personal and business risks require separate consideration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Dr. Kovács Péter an independent broker or a tied intermediary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "He is a tied insurance intermediary, not an independent broker. Since 2023 he has operated through PETANGIRA Kft. on behalf of Allianz Hungária Zrt. He does not compare the whole Hungarian insurance market."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I verify his intermediary registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the public MNB register. Personal registration: 123011100098. PETANGIRA Kft.: 223090200042. Check current status directly in the register."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is his educational and professional background?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PhD in crop science from the University of Debrecen (2020, summa cum laude); Allianz basic insurance professional examination (2023), as reported by his profile. His doctorate is not a law, medical or finance degree."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does he compare all insurance companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. He presents Allianz options as a tied intermediary. Existing policies from other insurers can be reviewed, but new offers are within his distribution authority. He may refer the client elsewhere if no suitable solution is available."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find client reviews and professional information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The advisor’s profile describes his qualifications and career. Reviews are available on his Google Business Profile; they reflect individual experiences. Verify registration and actual contractual terms separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is insurance advice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The first in-person or online consultation has no separate client-side charge and no contracting obligation. The policy premium depends on the selected product and terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the intermediary remunerated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The insurer remunerates him for intermediation. This does not make the insurance policy cost-free; product costs and the nature of remuneration are disclosed before contracting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines insurance premiums?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The type of insurance, risk factors, sums insured, coverage, deductible and other terms. A precise premium requires actual data and an up-to-date quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the cheapest policy always best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Coverage, caps, deductible, exclusions and services can differ. Price alone does not establish suitable protection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should pension insurance be considered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may be considered for long-term retirement savings if premiums are sustainable. Examine costs, risks, access and statutory tax-credit conditions; early termination may have financial or tax consequences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can home insurance cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on the contract, building, contents, other specified property and optional liability risks. Sums should reflect rebuilding and replacement costs and actual property use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do KGFB and CASCO differ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KGFB is compulsory motor third-party liability coverage; CASCO may cover specified damage to the insured vehicle. They serve different purposes and neither substitutes for the other."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What insurance may a business need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on premises, activity, equipment, contractual obligations and financial consequences: property, liability, interruption, machinery, fleet or employee cover may be relevant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who may need term life insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People whose death could financially affect dependants or household debt. The amount and term should reflect expenses, debts and available reserves; benefits are governed by the contract."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between health and accident insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Health insurance may arrange or finance specified healthcare; accident insurance typically pays benefits for defined consequences of accidents. Exact services and limits depend on the policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What agricultural insurance options are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possible crop, livestock, premises, building and machinery cover depends on farm activities and available terms. Subsidy rules and eligibility may change. The advisor’s crop-science background supports risk assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why consider travel insurance before travel abroad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It may mitigate financial effects of covered medical, accidental, baggage or assistance events. Check destination, duration, age, sports and existing conditions. The European Health Insurance Card is not equivalent to all such cover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can he review policies taken out with other insurers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Existing sums, deductibles, coverage and gaps can be reviewed. If change is appropriate, he can present alternatives from Allianz; review does not automatically mean switching."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should existing insurance be reviewed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The advisor’s stated practice is every one to two years or following major life changes, and at least annually for savings contracts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is underinsurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In property insurance it occurs when the insured amount is inadequate relative to the value considered under the contract; settlement may be insufficient or proportional under the policy terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I switch insurer just for a lower premium?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not automatically. Compare coverage, exclusions, limits, deductibles, termination and commencement. Early termination of savings or life policies can have costs or other consequences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a new policy after moving, renovating or expanding a business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. Review current cover, updated valuations, changed use and whether changes must be reported or the contract amended."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I request a tailored quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book a consultation and describe the need. After assessment, the advisor provides an offer in writing. An offer is not an in-force contract; confirm acceptance and commencement separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which documents are required for a policy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Requirements vary by product and circumstances: identification, property or vehicle data, prior policy, business information and possibly underwriting details. Use secure channels for sensitive data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does new insurance coverage start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The offer, issued contract and applicable rules determine commencement. Signing, premium payment and policy issuance may differ; waiting periods or other conditions may apply. Check the precise effective date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if premiums are paid late?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consequences depend on the policy and applicable rules and may include loss of cover. KGFB gaps can entail additional costs. Confirm the contract status with the insurer; late payment may not automatically restore cover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the advisor help after the policy is signed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, he supports changes, premium questions, reviews and claims notification for intermediated contracts. The insurer decides acceptance, amendments and benefits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do after an insured event?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prioritise personal safety and emergency assistance when needed, prevent further damage if safe, document the event, preserve records and report to the insurer according to the policy and required timeframe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I report a claim to Allianz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the insurer’s official online claims notification and status portal and select the insurance type. Contract terms and event type determine procedures and deadlines. The advisor may assist with intermediated contracts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents might the insurer request for claims handling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on the event: policy number, date and description, photographs, affected property information, repair estimates or invoices, official or medical records as applicable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does he assist with claim notification and settlement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "He helps explain procedures and required documents for relevant contracts. This is intermediary assistance, not independent loss adjustment. The insurer determines eligibility, amount and payout; no payment is promised."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does claim handling take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Timing depends on event type, documentation, inspections and applicable contractual or statutory deadlines. There is no single payout period for every policy. Retain the claim reference and check progress."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the insurer rejects my claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review the reasons, contractual provisions and documents. The insurer’s complaints channel is available. Depending on the issue and eligibility, consumers may use the Financial Arbitration Board, MNB consumer-protection channels or courts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I meet an insurance advisor in Debrecen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primarily at 4029 Debrecen, Sarok utca 10, by appointment. A meeting at Segner tér 7/C in Debrecen or other locations may be arranged in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is advice available in Hajdúszoboszló or Hajdú-Bihar County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, by prior arrangement. Online appointments are also available throughout Hungary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get advice online if I do not live in Debrecen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Review needs, policies and Allianz options online and receive a written offer. Identification and contracting processes may vary by product. The consultation language is Hungarian."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I book an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the online scheduling link or call +36 70 453 7433. Indicate the topic or existing contract; the first consultation is free and without obligation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact the advisor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phone: +36 70 453 7433. Email: peter.dr.kovacs@allianztanacsado.hu. Agree secure channels for any policy data; do not delay required notification to the insurer while waiting for a response."
+          }
+        }
+      ]
+    }
+  ]
+}

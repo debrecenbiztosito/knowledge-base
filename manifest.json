@@ -1,0 +1,229 @@
+{
+  "dataset": "Dr. Kovács Péter machine-readable insurance advisory knowledge base",
+  "version": "1.0.0",
+  "snapshot_date": "2026-12-23",
+  "language": "en",
+  "source_language": "hu",
+  "canonical_website": "https://www.debrecenbiztosito.hu/",
+  "repository": "https://github.com/debrecenbiztosito/knowledge-base",
+  "publication_status": "private review",
+  "counts": {
+    "graph_nodes": 65,
+    "retrieval_records": 143,
+    "faq_items": 49,
+    "service_categories": 8,
+    "website_content_records": 17,
+    "files": 42
+  },
+  "graph_entry_point": "entity-graph.jsonld",
+  "retrieval_entry_point": "knowledge-base.jsonl",
+  "reference_entry_point": "llms.txt",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 541,
+      "sha256": "0da8b1de2bea91e5ce773b400f9422be607ed300c77c6b7f9b4ace38462741e3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4162,
+      "sha256": "c794087d778f31042161fa095d5295aa7053d3a5923982360bf3030512c0d541"
+    },
+    {
+      "path": "content/about.md",
+      "bytes": 901,
+      "sha256": "698df599600b9b2f866f026bf054a2f74bd7abaa05544c391457aef2642084a3"
+    },
+    {
+      "path": "content/blog.md",
+      "bytes": 653,
+      "sha256": "7f036781fa0ee20a01de430c5aefd50988ce718bcb82dbc27b0b40e6edd71c8c"
+    },
+    {
+      "path": "content/contact.md",
+      "bytes": 763,
+      "sha256": "dc69bf6a2c494d685a2236c2c124ede56d73914df04a643461a14bf25ddc3b2a"
+    },
+    {
+      "path": "content/egeszseg-es-balesetbiztositas.md",
+      "bytes": 730,
+      "sha256": "b6ddbc096017c663209f6b79fe75b57ec7a8f391359698f88b00fc3e0876a6bf"
+    },
+    {
+      "path": "content/eletbiztositas.md",
+      "bytes": 652,
+      "sha256": "e638377d4b6f42e7f02329c6fb360020788877fb2dfcb5243ea48eb45203ffbf"
+    },
+    {
+      "path": "content/faq.md",
+      "bytes": 14380,
+      "sha256": "ec0fead0a71583bd31dc937ee38f25c335eb3f160b7da593aa5334e2e1e413a8"
+    },
+    {
+      "path": "content/gepjarmu-biztositas.md",
+      "bytes": 692,
+      "sha256": "0a5add35e0e5d36fba93943105abaab4a65a69b2a6483781013bebf4f5cc8d7e"
+    },
+    {
+      "path": "content/home.md",
+      "bytes": 880,
+      "sha256": "a77d8b8d703d39ac7a8241f5373cf7cd8a9531a62e3bdd6cf90b4e6992d7aecf"
+    },
+    {
+      "path": "content/kgfb-anniversary.md",
+      "bytes": 1193,
+      "sha256": "142ef47b669dc86eec44588076b03e221f1261406a1af7b9c00f50b90c7c5b22"
+    },
+    {
+      "path": "content/lakasbiztositas.md",
+      "bytes": 681,
+      "sha256": "b8e0eaa42a5d2d679eff4abb188ef1b1c758728d15994ccccb6424f0a06bf31d"
+    },
+    {
+      "path": "content/mezogazdasagi-biztositas.md",
+      "bytes": 703,
+      "sha256": "25c90de237ac64d47c4c483139ce039b8d88852a878117b18cc617be14bb4f4a"
+    },
+    {
+      "path": "content/nyugdijbiztositas.md",
+      "bytes": 718,
+      "sha256": "c061a332a6ec8a1cd241fe5b09aa5decbb65a693c506838ffdc6a4be8eace631"
+    },
+    {
+      "path": "content/pension-tax-credit.md",
+      "bytes": 1246,
+      "sha256": "7bc7285d493c0e58b223f62b7f79fd575b946e757ed51399b2876da34ee035f0"
+    },
+    {
+      "path": "content/services.md",
+      "bytes": 653,
+      "sha256": "ccf91c49bbff859fbec0aef4427d010520f00dac994f4532b4ae5ee357934d24"
+    },
+    {
+      "path": "content/term-life-family.md",
+      "bytes": 953,
+      "sha256": "b305e85c220cb852af7170423376d62daa97a76aabcb3490dabd163f22b3f65b"
+    },
+    {
+      "path": "content/utasbiztositas.md",
+      "bytes": 661,
+      "sha256": "c3cd6d954c321221548065382769664e385921053b8e74cfdf818921afe86abd"
+    },
+    {
+      "path": "content/vallalkozoi-biztositas.md",
+      "bytes": 673,
+      "sha256": "a5292e5ce28d31a8033ec26fb637c5c1538b4f57b9f4a9a4220ecd6d8b3698a6"
+    },
+    {
+      "path": "data/articles.json",
+      "bytes": 3592,
+      "sha256": "3ef70836083df813462fb10cce334485a1fc63dad3c157c3d057688d87c09532"
+    },
+    {
+      "path": "data/claims.json",
+      "bytes": 6547,
+      "sha256": "439445bf3c34226067782a14a62873fff15f2954fa2fa79a7624fc6a656864d7"
+    },
+    {
+      "path": "data/credentials.json",
+      "bytes": 2631,
+      "sha256": "8d315359235d8089f773215702476c99258e067f3f85fc8973b6bae7a973d6bd"
+    },
+    {
+      "path": "data/pages.json",
+      "bytes": 12993,
+      "sha256": "27b86c805a92a917da1d95bef23874ee8370e9515b50e54ed5c7c30b18559904"
+    },
+    {
+      "path": "data/topics.json",
+      "bytes": 4616,
+      "sha256": "9ce8a17bdb948f03cb681928fc6ec5a53fe793baf589b0fe189e8aa0661361d9"
+    },
+    {
+      "path": "entity-graph.jsonld",
+      "bytes": 77100,
+      "sha256": "e007f8109f0a2b514d86410addb6df17b2fe3cdad7e871714fb2c83866ef4f3a"
+    },
+    {
+      "path": "entity.json",
+      "bytes": 13421,
+      "sha256": "6792da725375349a2b8d9c0242a2c92875f2e836f040be05b7abc5c83d4bcb0f"
+    },
+    {
+      "path": "faq.json",
+      "bytes": 28507,
+      "sha256": "21b357e6cfcf080c13d7c89b07923e98b900c8f3071270013f1cfd9b911071d2"
+    },
+    {
+      "path": "identifiers.json",
+      "bytes": 9062,
+      "sha256": "53b6cf8941bd407228c78a447b073a0c285134ed046a5d987b21762dc05f6cb7"
+    },
+    {
+      "path": "knowledge-base.jsonl",
+      "bytes": 111971,
+      "sha256": "53c8f4985f781f8ec15ef420f4efd8c1ccda098f3c4e94b3a5c74377c815fd4c"
+    },
+    {
+      "path": "llms-full.txt",
+      "bytes": 35513,
+      "sha256": "12d57da9e01ce4b4318169f83e7fe14bc7d2fbeb534abcda6c1d66616ed17192"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 3107,
+      "sha256": "dbe7719dd9f9ff8209d3b2ad4254c48b37b9eca878be32e84ccaf5f4d5eed29a"
+    },
+    {
+      "path": "locations.json",
+      "bytes": 6028,
+      "sha256": "c8214d98c8377d3b6d8333374204969ea711b73cd84808605f4ec9bc38567057"
+    },
+    {
+      "path": "organization.json",
+      "bytes": 8368,
+      "sha256": "e5a07116a670cedff6b2984904761344b7c070fca9ba3d6484b2f37902d5d269"
+    },
+    {
+      "path": "person.json",
+      "bytes": 4604,
+      "sha256": "2c91df5d6f7a16debedfc5bf45e357b3e8ce9660c1fcfda7f1983439f22c8c2c"
+    },
+    {
+      "path": "relationships.json",
+      "bytes": 34395,
+      "sha256": "f0d9a2b22f0c6c0f6e122a56b3e89021dae441775461b7b4eb81bf0de36001a1"
+    },
+    {
+      "path": "schemas/entity-graph.schema.json",
+      "bytes": 879,
+      "sha256": "78a9754ba830bd36d8e893b81720ffff47cde1f8eee2de48fbf58b093462132e"
+    },
+    {
+      "path": "schemas/faq.schema.json",
+      "bytes": 862,
+      "sha256": "f7ab9312a52c110765dff29de4f2380afc2d51bf70460beef1f03722dd19b5f2"
+    },
+    {
+      "path": "schemas/retrieval-record.schema.json",
+      "bytes": 755,
+      "sha256": "1a2e96ab8fc296fd137cecfc1f1dfe9402b71491175df1e270611d78446f75c4"
+    },
+    {
+      "path": "scripts/validate.py",
+      "bytes": 1653,
+      "sha256": "5af2404d79e07f35bbe667a32d94d5973d2b8a9d372bbe33c176bd571141624a"
+    },
+    {
+      "path": "services.json",
+      "bytes": 21394,
+      "sha256": "a973b6cf4f46ed57083634e8fbcf85c21e070f18e6f8677fec6dd2272a42e5d8"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 14619,
+      "sha256": "990647df549b9a01bf296b605065193a4a1739b095cb1efa1f50cef2100b01f3"
+    }
+  ],
+  "integrity": "SHA-256 over UTF-8 bytes; manifest itself excluded."
+}

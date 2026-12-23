@@ -1,0 +1,332 @@
+{
+  "snapshot_date": "2026-12-23",
+  "source_policy": "The Hungarian website is the first-party source; external records are linked verification targets. A linked record does not imply fresh independent verification. The website states MNB verification on 2026-12-17. Check current status directly with MNB; no guarantee of search indexing.",
+  "sources": [
+    {
+      "id": "site-home",
+      "url": "https://www.debrecenbiztosito.hu/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-about",
+      "url": "https://www.debrecenbiztosito.hu/rolam/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-services",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-faq",
+      "url": "https://www.debrecenbiztosito.hu/gyik/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-contact",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-blog",
+      "url": "https://www.debrecenbiztosito.hu/blog/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-term-life-family",
+      "url": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-kgfb-anniversary",
+      "url": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-pension-tax-credit",
+      "url": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-nyugdijbiztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-lakasbiztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-gepjarmu-biztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-vallalkozoi-biztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-eletbiztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-egeszseg-es-balesetbiztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-mezogazdasagi-biztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "id": "site-utasbiztositas",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/",
+      "kind": "first-party website",
+      "language": "hu",
+      "review_date": "2026-12-23",
+      "coverage": "public website content; English summary"
+    },
+    {
+      "url": "https://www.linkedin.com/in/dr-kov%C3%A1cs-p%C3%A9ter-950b0744a/",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://www.facebook.com/drkovacs.biztositas/",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://www.tiktok.com/@biztonsagosjovoszakerto",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=authors10052564",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs",
+      "kind": "external directory or profile",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "title": "BNI member profile",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/cegkereso/vallalati-profilok.petangira_korl%2525C3%2525A1tolt_felel%2525C5%252591ss%2525C3%2525A9g%2525C5%2525B1_t%2525C3%2525A1rsas%2525C3%2525A1g.509ca9f84a46097206ca5165e47f39ca.html",
+      "kind": "external directory or profile",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "title": "Dun & Bradstreet company profile",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://creditonline.hu/hu/petangira-kft/0909035312b",
+      "kind": "external directory or profile",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "title": "CreditOnline company information",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://webshop.opten.hu/petangira-kft-e18812997.html",
+      "kind": "external directory or profile",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "title": "OPTEN company information",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://debrecen.cylex.hu/ceg-info/dr--kov%c3%a1cs-p%c3%a9ter-biztos%c3%adt%c3%a1si-tan%c3%a1csad%c3%b3-1276249.html",
+      "kind": "external directory or profile",
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "title": "Cylex local business listing",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://www.google.com/maps?cid=14522625677101156127",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902",
+      "kind": "external identity/profile link",
+      "entity_id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678",
+      "kind": "university repository",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "status": "linked from approved structured data"
+    },
+    {
+      "url": "https://www.allianz.hu/hu_HU/",
+      "kind": "insurer official website",
+      "entity_id": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+    },
+    {
+      "url": "https://regiszter.mnb.hu/Person/History?id=241519",
+      "kind": "regulator record",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person",
+      "title": "MNB personal intermediary register",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://regiszter.mnb.hu/Company/History?id=262992",
+      "kind": "regulator record",
+      "entity_id": "https://www.debrecenbiztosito.hu/#petangira",
+      "title": "MNB company intermediary register",
+      "status": "linked from approved structured data; check live for current status"
+    },
+    {
+      "url": "https://share.google/LLphIfAqIANxARrRI",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/biztositas",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://mabisz.hu/gyakori-kerdesek-mik-a-biztositott-kotelezettsegei-biztositasi-esemeny-bekovetkeztekor/",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/karbejelentes-karstatusz-lekerdezes.html",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://www.allianz.hu/hu_HU/lakossagi/karbejelentes-es-ugyintezes/panaszbejelentes.html",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/penzugyi-panasz",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=4029%20Debrecen%2C%20Sarok%20utca%2010.",
+      "kind": "FAQ reference",
+      "status": "linked from approved FAQ; verify before relying on time-sensitive information"
+    },
+    {
+      "url": "https://petangirakft.pipedrive.com/scheduler/expeQrse/biztositasaival-penzugyeivel-kapcsolatos-megbeszeles",
+      "kind": "appointment scheduler",
+      "entity_id": "https://www.debrecenbiztosito.hu/#person"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/eletbiztositasok/halaleseti-eleresi-es-vegyes-biztositas",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/kockazati-eletbiztositas-csalad/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/ervenyes-szabalyok-a-kgfb-rendszereben",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/fedezetlensegi-dijak",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/biztositasok/gepjarmu-biztositas/az-erdekmulas-szabalyai",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/kgfb-evfordulo-biztositovaltas/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://www.mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas/nyugdij-celu-ongondoskodasi-termekek-osszefoglalasa",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://mnb.hu/fogyasztovedelem/nyugdij-celu-ongondoskodas",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "status": "not independently revalidated in this snapshot"
+    },
+    {
+      "url": "https://mnb.hu/letoltes/biztositasi-oktatasi-segedanyag-2023.pdf#page=111",
+      "kind": "official reference cited in first-party article",
+      "linked_from": "https://www.debrecenbiztosito.hu/nyugdijbiztositas-adojovairas/",
+      "status": "not independently revalidated in this snapshot"
+    }
+  ]
+}
