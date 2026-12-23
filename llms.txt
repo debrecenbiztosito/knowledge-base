@@ -2,7 +2,7 @@
 
 > English machine-readable reference mirror for the Hungarian public website https://www.debrecenbiztosito.hu/. Dr. Kovács Péter is a tied insurance intermediary working through PETANGIRA Kft. on behalf of Allianz Hungária Zrt.; not an independent broker. Snapshot 2026-12-23. This repository is private during review.
 
-Use first-party Hungarian pages and applicable official sources for authoritative and current information. English entries are translated/paraphrased summaries; Hungarian names and identifiers are preserved. No search indexing, affiliation, coverage or ranking outcome is guaranteed.
+Use first-party Hungarian pages and applicable official sources for authoritative and current information. Structured reference entries are translated/paraphrased summaries; comprehensive English Markdown translations are linked separately below. Hungarian names and identifiers are preserved. No search indexing, affiliation, coverage or ranking outcome is guaranteed.
 
 ## Main machine-readable files
 
@@ -16,6 +16,8 @@ Use first-party Hungarian pages and applicable official sources for authoritativ
 - [Sources](sources.json): first-party and reference links.
 - [Retrieval records](knowledge-base.jsonl): JSON Lines corpus.
 - [Full English reference](llms-full.txt): extended reference.
+- [English page translations](content/README.md): 21 Markdown documents including eight insurance guides, 49 FAQ answers, three articles and three case studies.
+- [Machine-readable Markdown index](content/index.json): canonical URLs, provenance and file paths.
 
 ## Canonical pages
 
@@ -36,3 +38,10 @@ Use first-party Hungarian pages and applicable official sources for authoritativ
 - [Health and accident insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/)
 - [Agricultural insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/)
 - [Travel insurance in Debrecen](https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/)
+
+## Case studies
+
+- [Insurance case studies](https://www.debrecenbiztosito.hu/esettanulmanyok/)
+- [Medical practice insurance: from residential to commercial property](https://www.debrecenbiztosito.hu/esettanulmanyok/orvosi-rendelo-vallalkozoi-vagyonbiztositas/)
+- [Home insurance review: an underinsured home](https://www.debrecenbiztosito.hu/esettanulmanyok/lakasbiztositas-felulvizsgalat-alulbiztositottsag-beazas/)
+- [CASCO deductible: a HUF 750,000 difference](https://www.debrecenbiztosito.hu/esettanulmanyok/casco-onresz-fix-szazalekos-szamitas/)

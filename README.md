@@ -1,6 +1,6 @@
 # Dr. Kovács Péter — machine-readable knowledge base
 
-English reference dataset for [debrecenbiztosito.hu](https://www.debrecenbiztosito.hu/), version **1.0.0**, snapshot **2026-12-23**. This private review-stage dataset is not the live Hungarian website. Only public-facing business and professional facts are included. No customers' private information, account credentials, source code, WordPress database or reviews copied from a third-party widget.
+English reference dataset for [debrecenbiztosito.hu](https://www.debrecenbiztosito.hu/), version **1.1.0**, snapshot **2026-12-23**. This private review-stage dataset is not the live Hungarian website. Only public-facing business and professional facts are included. No customers' private information, account credentials, source code, WordPress database or reviews copied from a third-party widget.
 
 ## Entity model
 
@@ -9,7 +9,7 @@ English reference dataset for [debrecenbiztosito.hu](https://www.debrecenbiztosi
 - **Dr. Kovács Péter biztosítási tanácsadó**: consultation office, not a separate company.
 - **Allianz Hungária Zrt.**: principal insurer, not the advisor or company.
 
-Original canonical IDs from the approved structured data are preserved (person, petangira, insurance-agency). Public site content remains Hungarian; English text here is a curated translation or reference summary, not a verbatim full-site mirror. Proper names, official names, URLs, identifiers and original terms are intentionally preserved.
+Original canonical IDs from the approved structured data are preserved (person, petangira, insurance-agency). Public site content remains Hungarian; The content directory contains 19 comprehensive edited English translations of substantive first-party text and two archive indexes. Repetitive interface content, decorative media and third-party reviews are omitted. The original 17 structured page summaries and the existing JSONL retrieval corpus remain separate from this expanded Markdown layer. Proper names, official names, URLs, identifiers and original terms are intentionally preserved.
 
 ## Machine-reading entry points
 
@@ -28,7 +28,8 @@ Original canonical IDs from the approved structured data are preserved (person, 
 | [knowledge-base.jsonl](knowledge-base.jsonl) | Retrieval corpus (143 independently parseable records) |
 | [manifest.json](manifest.json) | Version, paths, SHA-256 integrity digests |
 | [llms.txt](llms.txt) / [llms-full.txt](llms-full.txt) | Lightweight and extended LLM references |
-| [content/](content/) | 17 canonical website summaries |
+| [content/](content/) | 21 English Markdown documents: 19 translations and two archive indexes |
+| [content/index.json](content/index.json) | Machine-readable catalogue of Markdown documents, canonical URLs and source links |
 | [data/](data/) | Additional claims, topics, credential and article data |
 | [schemas/](schemas/) | Data contracts |
 | [scripts/validate.py](scripts/validate.py) | Local validation using Python standard library |

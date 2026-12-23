@@ -1,6 +1,6 @@
 {
   "dataset": "Dr. Kovács Péter machine-readable insurance advisory knowledge base",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "snapshot_date": "2026-12-23",
   "language": "en",
   "source_language": "hu",
@@ -13,7 +13,10 @@
     "faq_items": 49,
     "service_categories": 8,
     "website_content_records": 17,
-    "files": 42
+    "files": 48,
+    "english_markdown_documents": 21,
+    "translated_substantive_texts": 19,
+    "generated_archive_indexes": 2
   },
   "graph_entry_point": "entity-graph.jsonld",
   "retrieval_entry_point": "knowledge-base.jsonl",
@@ -21,98 +24,128 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 541,
-      "sha256": "0da8b1de2bea91e5ce773b400f9422be607ed300c77c6b7f9b4ace38462741e3"
+      "bytes": 1264,
+      "sha256": "ae905b5ae33c6212ca1bfe03dc3adf43dd9ec13a4051103362542401e0b2c65c"
     },
     {
       "path": "README.md",
-      "bytes": 4162,
-      "sha256": "c794087d778f31042161fa095d5295aa7053d3a5923982360bf3030512c0d541"
+      "bytes": 4583,
+      "sha256": "d072b2cf7c9a3a43a1cc8e2f33d346669bf3a6e4efe08e490a3f796a16627e89"
+    },
+    {
+      "path": "content/README.md",
+      "bytes": 3606,
+      "sha256": "1cda4dd676763e3ec415700f76ac2f3685ab5e41be73f27fbec338b7c17fe6a6"
     },
     {
       "path": "content/about.md",
-      "bytes": 901,
-      "sha256": "698df599600b9b2f866f026bf054a2f74bd7abaa05544c391457aef2642084a3"
+      "bytes": 8027,
+      "sha256": "5406fbf31c31b4239f0c91111e719412b539a2bda669158b7f782044ab27f4c1"
     },
     {
       "path": "content/blog.md",
-      "bytes": 653,
-      "sha256": "7f036781fa0ee20a01de430c5aefd50988ce718bcb82dbc27b0b40e6edd71c8c"
+      "bytes": 1951,
+      "sha256": "e470e511e4d18654dd3dfa6dbe7b762af5c57e48979024ba1756fff6fbcf87f9"
+    },
+    {
+      "path": "content/case-casco-deductible.md",
+      "bytes": 4289,
+      "sha256": "70174d8e554d599c021a474ac34a38a96726bab298048a4b6cf702ae44e77599"
+    },
+    {
+      "path": "content/case-home-underinsurance.md",
+      "bytes": 4757,
+      "sha256": "063ec814512c165af2456f697e18b0207bd66d34733201cc914fb3331b30eb99"
+    },
+    {
+      "path": "content/case-medical-practice.md",
+      "bytes": 4459,
+      "sha256": "f484666d147fa4cfe586b469cc48ec04b84afc0920f3542e8349e389c70a4d62"
+    },
+    {
+      "path": "content/case-studies.md",
+      "bytes": 1762,
+      "sha256": "95a91dec2d4905b1822ca079e12c8101584889833eb7ee867329b38cccb2461a"
     },
     {
       "path": "content/contact.md",
-      "bytes": 763,
-      "sha256": "dc69bf6a2c494d685a2236c2c124ede56d73914df04a643461a14bf25ddc3b2a"
+      "bytes": 5309,
+      "sha256": "b1660d54cefee393d915b079abcd66a4d0ae2c1d39544a96616ec3f59a1cd4d6"
     },
     {
       "path": "content/egeszseg-es-balesetbiztositas.md",
-      "bytes": 730,
-      "sha256": "b6ddbc096017c663209f6b79fe75b57ec7a8f391359698f88b00fc3e0876a6bf"
+      "bytes": 9309,
+      "sha256": "92134962993acdd31557b0464b60a48ebbabf054c85497f62f2edb23d72052ca"
     },
     {
       "path": "content/eletbiztositas.md",
-      "bytes": 652,
-      "sha256": "e638377d4b6f42e7f02329c6fb360020788877fb2dfcb5243ea48eb45203ffbf"
+      "bytes": 8899,
+      "sha256": "e36c9bd300f961d51cbe49c4799565103b5ff50c61f15f98e457961faca289ff"
     },
     {
       "path": "content/faq.md",
-      "bytes": 14380,
-      "sha256": "ec0fead0a71583bd31dc937ee38f25c335eb3f160b7da593aa5334e2e1e413a8"
+      "bytes": 25167,
+      "sha256": "4a9d1b07c7992eea4cd340b7c18a5c2ebd5e875a7a081c902c1f0228044f8550"
     },
     {
       "path": "content/gepjarmu-biztositas.md",
-      "bytes": 692,
-      "sha256": "0a5add35e0e5d36fba93943105abaab4a65a69b2a6483781013bebf4f5cc8d7e"
+      "bytes": 10572,
+      "sha256": "af1bb5ebbd9e137108851f36b22a7db59553b0eedebe9f0a38265ff5b43f885a"
     },
     {
       "path": "content/home.md",
-      "bytes": 880,
-      "sha256": "a77d8b8d703d39ac7a8241f5373cf7cd8a9531a62e3bdd6cf90b4e6992d7aecf"
+      "bytes": 12197,
+      "sha256": "8f8de9739fdae194cc7343d778ac5f143ce25e6c9166f81e8acedcec316ef0c8"
+    },
+    {
+      "path": "content/index.json",
+      "bytes": 26546,
+      "sha256": "e4ae61a0067897db043d9838d87a2466c8b2a99ed671aed714584c7e01c8f333"
     },
     {
       "path": "content/kgfb-anniversary.md",
-      "bytes": 1193,
-      "sha256": "142ef47b669dc86eec44588076b03e221f1261406a1af7b9c00f50b90c7c5b22"
+      "bytes": 4395,
+      "sha256": "0268410b3d963d7e48775fefc9a0069a18f99d2a3dc3deac54fdc9ff852d700b"
     },
     {
       "path": "content/lakasbiztositas.md",
-      "bytes": 681,
-      "sha256": "b8e0eaa42a5d2d679eff4abb188ef1b1c758728d15994ccccb6424f0a06bf31d"
+      "bytes": 9293,
+      "sha256": "9e3495ac8ce75a1020a67b8c59547737d1403ea80a702794dc31839f19729fb0"
     },
     {
       "path": "content/mezogazdasagi-biztositas.md",
-      "bytes": 703,
-      "sha256": "25c90de237ac64d47c4c483139ce039b8d88852a878117b18cc617be14bb4f4a"
+      "bytes": 11061,
+      "sha256": "40df953e08e8796c274115d700afc2ec6e151d0026fef17ed4c6ecf06ead0838"
     },
     {
       "path": "content/nyugdijbiztositas.md",
-      "bytes": 718,
-      "sha256": "c061a332a6ec8a1cd241fe5b09aa5decbb65a693c506838ffdc6a4be8eace631"
+      "bytes": 7746,
+      "sha256": "83b3418234a350a06dd7ce41e9b568ad6a7c2cb28b803230576d4632e35c85bb"
     },
     {
       "path": "content/pension-tax-credit.md",
-      "bytes": 1246,
-      "sha256": "7bc7285d493c0e58b223f62b7f79fd575b946e757ed51399b2876da34ee035f0"
+      "bytes": 4334,
+      "sha256": "80777b51a3097c107710751bf69eb1689c5acb453dab0163d266d2b5fe929f68"
     },
     {
       "path": "content/services.md",
-      "bytes": 653,
-      "sha256": "ccf91c49bbff859fbec0aef4427d010520f00dac994f4532b4ae5ee357934d24"
+      "bytes": 5157,
+      "sha256": "de5c459b512446d422aeb3f67a73916f8ce6a79d56e47a275a1530bb97eac804"
     },
     {
       "path": "content/term-life-family.md",
-      "bytes": 953,
-      "sha256": "b305e85c220cb852af7170423376d62daa97a76aabcb3490dabd163f22b3f65b"
+      "bytes": 4097,
+      "sha256": "44fe8d19139940fd038ae162273aa7c9e43a7e2030750e3875a3931eb14920bd"
     },
     {
       "path": "content/utasbiztositas.md",
-      "bytes": 661,
-      "sha256": "c3cd6d954c321221548065382769664e385921053b8e74cfdf818921afe86abd"
+      "bytes": 10075,
+      "sha256": "2c672eacb03856e88ae566f1d8234a984e04d8438a6b4664fbe6ab67e03e1b3f"
     },
     {
       "path": "content/vallalkozoi-biztositas.md",
-      "bytes": 673,
-      "sha256": "a5292e5ce28d31a8033ec26fb637c5c1538b4f57b9f4a9a4220ecd6d8b3698a6"
+      "bytes": 12157,
+      "sha256": "80785f1cf7dcb55416f5505f8062a4cbf7fe11104629a9113159c69042ceb4c9"
     },
     {
       "path": "data/articles.json",
@@ -166,13 +199,13 @@
     },
     {
       "path": "llms-full.txt",
-      "bytes": 35513,
-      "sha256": "12d57da9e01ce4b4318169f83e7fe14bc7d2fbeb534abcda6c1d66616ed17192"
+      "bytes": 35663,
+      "sha256": "468aaa38c46f7f95ac9e5dcf041e2307b37648647f677d960bf342831de28cd7"
     },
     {
       "path": "llms.txt",
-      "bytes": 3107,
-      "sha256": "dbe7719dd9f9ff8209d3b2ad4254c48b37b9eca878be32e84ccaf5f4d5eed29a"
+      "bytes": 4008,
+      "sha256": "5f0dbfd8956b7c638d8024d8c10189e7a1f8616d66d647322d958a609f24d249"
     },
     {
       "path": "locations.json",
@@ -211,8 +244,8 @@
     },
     {
       "path": "scripts/validate.py",
-      "bytes": 1653,
-      "sha256": "5af2404d79e07f35bbe667a32d94d5973d2b8a9d372bbe33c176bd571141624a"
+      "bytes": 2457,
+      "sha256": "41a4044c8e463c30206bcf78f3674c326381e20d04a8915ab4885e1fc1b469cd"
     },
     {
       "path": "services.json",
@@ -225,5 +258,6 @@
       "sha256": "990647df549b9a01bf296b605065193a4a1739b095cb1efa1f50cef2100b01f3"
     }
   ],
-  "integrity": "SHA-256 over UTF-8 bytes; manifest itself excluded."
+  "integrity": "SHA-256 over UTF-8 bytes; manifest itself excluded.",
+  "markdown_entry_point": "content/index.json"
 }
